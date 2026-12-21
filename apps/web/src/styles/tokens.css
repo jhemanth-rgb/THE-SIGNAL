@@ -1,0 +1,34 @@
+:root {
+  /* Surface & Ink — Dark Optical Light-Table */
+  --bg-obsidian: #080b10;
+  --bg-obsidian-elevated: #0e131b;
+  --bg-slate-glass: #11161f;
+  --bg-hairline-dark: rgba(226, 232, 240, 0.14);
+  --bg-hairline-dark-strong: rgba(226, 232, 240, 0.26);
+  --text-ivory: #f4f1ea;
+  --text-mist: #a7b4c4;
+
+  /* Surface & Ink — Warm Archival Stone (Clinical Plate) */
+  --bg-stone: #f3efe6;
+  --bg-stone-card: #faf8f3;
+  --bg-hairline-stone: rgba(20, 25, 33, 0.14);
+  --text-ink: #141921;
+  --text-graphite: #4a5565;
+
+  /* Biological Actor Tokens (Double-encoded with silhouette & labels) */
+  --bio-vegfa: #e59f3c;
+  --bio-hypoxia: #d95d39;
+  --bio-mab-cdr: #4cc9f0;
+  --bio-mab-frame: #cbd5e1;
+  --bio-endothelial: #2ec4b6;
+  --bio-signal-on: #f4a261;
+  --semantic-caution: #c83e3b;
+
+  /* Typography */
+  --font-display: var(--font-instrument-serif), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-jakarta-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Easing & Timing */
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+}

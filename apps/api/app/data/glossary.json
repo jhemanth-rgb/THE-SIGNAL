@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "2026.12.21-stage4",
+  "items": [
+    {
+      "term_id": "vegf-a",
+      "term": "VEGF-A",
+      "expanded_name": "Vascular Endothelial Growth Factor A",
+      "plain_definition": "A natural chemical messenger protein released by oxygen-short cells to signal nearby blood vessels to sprout new branches.",
+      "technical_definition": "A secreted homodimeric glycoprotein encoded by VEGFA (notably VEGF165 and VEGF121 splice isoforms) that acts as the primary agonist for VEGFR-1 and VEGFR-2 on vascular endothelial cells.",
+      "citation_ids": ["REF-FERRARA-1989", "REF-APTE-2019"]
+    },
+    {
+      "term_id": "bevacizumab",
+      "term": "Bevacizumab",
+      "expanded_name": "Recombinant Humanized Monoclonal IgG1 Antibody (anti-VEGF-A)",
+      "plain_definition": "An engineered Y-shaped protein medicine (~149 kDa) that latches onto free-floating VEGF-A messengers so they cannot activate blood vessel receivers.",
+      "technical_definition": "A ~149 kDa recombinant humanized IgG1 antibody (~93% human framework/Fc, ~7% murine A.4.6.1 CDRs) produced in CHO cells that binds soluble VEGF-A and sterically blocks receptor engagement.",
+      "citation_ids": ["REF-FDA-PI", "REF-PRESTA-1997", "REF-MULLER-1998"]
+    },
+    {
+      "term_id": "endothelial-cell",
+      "term": "Endothelial Cell",
+      "expanded_name": "Vascular Endothelial Cell",
+      "plain_definition": "The specialized flat cells that form the smooth single-cell-thick inner lining of every blood vessel.",
+      "technical_definition": "Mesoderm-derived monolayer lining the vascular lumen that regulates permeability, vasomotor tone, coagulation, and angiogenic sprouting via receptor tyrosine kinases such as VEGFR-2.",
+      "citation_ids": ["REF-SIMONS-2016"]
+    },
+    {
+      "term_id": "vegfr-2",
+      "term": "VEGFR-2",
+      "expanded_name": "Vascular Endothelial Growth Factor Receptor 2 (KDR / Flk-1)",
+      "plain_definition": "The main molecular 'receiver switch' on blood vessel cells that responds to VEGF-A by triggering cell division, survival, and vessel leakiness.",
+      "technical_definition": "Primary angiogenic receptor tyrosine kinase on endothelial cells; ligand-induced dimerization triggers autophosphorylation (including Tyr1175 and Tyr951) and downstream MAPK/ERK, PI3K/Akt, and Src/eNOS cascades.",
+      "citation_ids": ["REF-SIMONS-2016", "REF-FDA-PI"]
+    },
+    {
+      "term_id": "vegfr-1",
+      "term": "VEGFR-1",
+      "expanded_name": "Vascular Endothelial Growth Factor Receptor 1 (Flt-1)",
+      "plain_definition": "A high-grip companion receiver on blood vessel cells that mostly acts like a sponge/decoy to fine-tune how much VEGF-A reaches VEGFR-2.",
+      "technical_definition": "High-affinity VEGF receptor tyrosine kinase with weak intrinsic kinase activity in adult endothelium; commonly functions as a ligand sink/decoy modulator (especially as soluble sFlt-1).",
+      "citation_ids": ["REF-SIMONS-2016", "REF-APTE-2019"]
+    },
+    {
+      "term_id": "angiogenesis",
+      "term": "Angiogenesis",
+      "expanded_name": "Sprouting Blood Vessel Formation",
+      "plain_definition": "The biological process of growing new tiny blood vessels out of existing ones—essential for healing wounds, and hijacked by growing tumours.",
+      "technical_definition": "Formation of new microvascular sprouts from pre-existing vessels driven by endothelial tip-cell migration, stalk-cell proliferation, and basement membrane remodeling.",
+      "citation_ids": ["REF-FOLKMAN-1971", "REF-APTE-2019"]
+    },
+    {
+      "term_id": "hypoxia",
+      "term": "Hypoxia & HIF-1alpha",
+      "expanded_name": "Low Oxygen Tension & Hypoxia-Inducible Factor 1-alpha",
+      "plain_definition": "An oxygen shortage inside crowded tissue that triggers an internal alarm protein (HIF-1alpha) to turn on VEGF-A production.",
+      "technical_definition": "Reduced tissue partial pressure of oxygen that prevents prolyl-hydroxylase degradation of HIF-1alpha, allowing nuclear translocation and transcriptional activation of VEGFA.",
+      "citation_ids": ["REF-APTE-2019"]
+    },
+    {
+      "term_id": "homodimer",
+      "term": "Homodimer",
+      "expanded_name": "Two-Part Symmetric Protein Complex",
+      "plain_definition": "A protein built from two identical halves joined together—giving VEGF-A two matching docking ends so it can bridge two receivers at once.",
+      "technical_definition": "Quaternary protein assembly of two identical polypeptide subunits arranged antiparallel in VEGF-A, presenting two symmetric receptor-binding poles.",
+      "citation_ids": ["REF-MULLER-1998"]
+    },
+    {
+      "term_id": "steric-occlusion",
+      "term": "Steric Occlusion",
+      "expanded_name": "Physical Docking-Site Blockade",
+      "plain_definition": "Physically covering the key-shaped part of a molecule so it can no longer fit into its matching lock.",
+      "technical_definition": "Physical overlap of the bevacizumab Fab binding footprint (PDB 1BJ1) with the VEGFR-1/VEGFR-2 binding epitopes at both poles of the VEGF-A homodimer.",
+      "citation_ids": ["REF-MULLER-1998", "REF-FDA-PI"]
+    },
+    {
+      "term_id": "vascular-normalization",
+      "term": "Vascular Normalization",
+      "expanded_name": "Transient Stabilization of Abnormal Tumour Vessels",
+      "plain_definition": "A temporary calming effect where leaky, tangled tumour blood vessels tighten up after VEGF-A signalling is turned down—helping partner medicines flow in better.",
+      "technical_definition": "Transient structural and functional pruning/stabilization of immature tumour microvessels under carefully timed anti-VEGF blockade, reducing permeability and interstitial fluid pressure; not a universal or permanent outcome.",
+      "citation_ids": ["REF-JAIN-2005", "REF-WILLETT-2004"]
+    },
+    {
+      "term_id": "interstitial-fluid-pressure",
+      "term": "Interstitial Fluid Pressure",
+      "expanded_name": "Fluid Back-Pressure Inside Tissue",
+      "plain_definition": "Built-up fluid pressure inside a tumour caused by leaky blood vessels, which pushes incoming medicines back out.",
+      "technical_definition": "Elevated hydrostatic pressure in the tumour interstitium resulting from hyperpermeable neovessels and impaired lymphatic drainage, hindering convective drug transport.",
+      "citation_ids": ["REF-JAIN-2005", "REF-WILLETT-2004"]
+    },
+    {
+      "term_id": "humanized-igg1",
+      "term": "Humanized IgG1 Antibody",
+      "expanded_name": "93% Human / 7% Murine Monoclonal Immunoglobulin G1",
+      "plain_definition": "A lab-designed Y-shaped antibody that is mostly human protein (to stay quietly in the bloodstream for weeks) with tiny mouse-derived fingertips that recognize VEGF-A.",
+      "technical_definition": "Recombinant IgG1 engineered from murine mAb A.4.6.1 retaining ~93% human framework/Fc sequence and ~7% murine CDR loops, yielding an average half-life of ~20 days.",
+      "citation_ids": ["REF-PRESTA-1997", "REF-FDA-PI"]
+    }
+  ]
+}

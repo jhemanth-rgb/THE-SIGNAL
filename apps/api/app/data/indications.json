@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "2026.12.21-stage4",
+  "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+  "administration_summary": {
+    "route": "Intravenous (IV) infusion only (do not administer as IV push or bolus)",
+    "infusion_schedule": [
+      "First infusion: over 90 minutes",
+      "Second infusion: over 60 minutes if first infusion is tolerated",
+      "Subsequent infusions: over 30 minutes if 60-minute infusion is tolerated"
+    ],
+    "mean_half_life_days": 20,
+    "half_life_range_days": "11-50 days",
+    "citation_ids": ["REF-FDA-PI"]
+  },
+  "boxed_warnings": [
+    {
+      "warning_id": "BW-GI-PERF",
+      "title": "Gastrointestinal Perforations",
+      "summary": "Serious and sometimes fatal gastrointestinal perforation occurred in 0.3% to 3% of patients across clinical studies. Permanently discontinue bevacizumab in patients who develop GI perforation.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "warning_id": "BW-WOUND",
+      "title": "Surgery and Wound Healing Complications",
+      "summary": "Severe and fatal wound healing complications, including wound dehiscence, can occur because VEGF-A is needed for normal tissue repair. Withhold at least 28 days prior to elective surgery and do not initiate for at least 28 days after surgery and until the surgical wound is fully healed.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "warning_id": "BW-HEMORRHAGE",
+      "title": "Hemorrhage",
+      "summary": "Severe or fatal hemorrhage, including hemoptysis, gastrointestinal bleeding, central nervous system hemorrhage, and vaginal bleeding, is increased. Do not administer to patients with serious hemorrhage or recent history of significant hemoptysis.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "citation_ids": ["REF-FDA-PI"]
+    }
+  ],
+  "misconception_guardrails": [
+    {
+      "guardrail_id": "GRD-NO-DIRECT-KILL",
+      "misconception": "Bevacizumab directly attacks or poisons tumour cells.",
+      "evidence_correction": "Bevacizumab binds extracellular VEGF-A and interferes with endothelial receptor signalling; it is not a direct cytotoxic cancer-cell killer.",
+      "citation_ids": ["REF-FDA-PI", "REF-MULLER-1998"]
+    },
+    {
+      "guardrail_id": "GRD-NO-GUARANTEED-STARVATION",
+      "misconception": "Blocking VEGF-A guarantees complete tumour starvation or cure.",
+      "evidence_correction": "Tumours can utilize redundant angiogenic pathways or pre-existing vessels, and outcomes are not guaranteed; clinical benefit is predominantly established in combination regimens and varies by indication.",
+      "citation_ids": ["REF-JAIN-2005", "REF-FDA-PI"]
+    },
+    {
+      "guardrail_id": "GRD-NOT-TUMOUR-ONLY",
+      "misconception": "Anti-VEGF therapy affects only tumour blood vessels.",
+      "evidence_correction": "Healthy blood vessels and wound repair also depend on VEGF-A, explaining FDA Boxed Warnings around surgery, GI perforation, and bleeding.",
+      "citation_ids": ["REF-FDA-PI", "REF-APTE-2019"]
+    }
+  ],
+  "items": [
+    {
+      "indication_id": "ind-mcrc",
+      "cancer_type": "Metastatic Colorectal Cancer (mCRC)",
+      "status": "approved",
+      "regimen_summary": "First- or second-line in combination with intravenous fluorouracil-based chemotherapy; also second-line after progression on a first-line bevacizumab regimen in combination with fluoropyrimidine-irinotecan- or fluoropyrimidine-oxaliplatin-based chemotherapy.",
+      "limitations_or_notes": "Limitation of Use: Not indicated for the adjuvant treatment of colon cancer.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": "First approved February 26, 2004 following the Phase III IFL trial (Hurwitz et al., 2004), making bevacizumab the first FDA-approved angiogenesis inhibitor.",
+      "claims": [
+        {
+          "claim_id": "CLM-IND-MCRC",
+          "statement": "FDA-approved for first- or second-line metastatic colorectal cancer with IV fluorouracil-based regimens (and second-line post-bevacizumab with fluoropyrimidine-irinotecan/oxaliplatin); not indicated for adjuvant colon cancer.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI", "REF-HURWITZ-2004"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI", "REF-HURWITZ-2004"]
+    },
+    {
+      "indication_id": "ind-nsclc",
+      "cancer_type": "Non-Squamous Non-Small Cell Lung Cancer (NSCLC)",
+      "status": "approved",
+      "regimen_summary": "First-line treatment of unresectable, locally advanced, recurrent, or metastatic non-squamous NSCLC in combination with carboplatin and paclitaxel.",
+      "limitations_or_notes": "Restricted to non-squamous histology due to severe/fatal hemoptysis risk in squamous histology.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": null,
+      "claims": [
+        {
+          "claim_id": "CLM-IND-NSCLC",
+          "statement": "FDA-approved in combination with carboplatin and paclitaxel for first-line unresectable, locally advanced, recurrent, or metastatic non-squamous NSCLC.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "indication_id": "ind-gbm",
+      "cancer_type": "Recurrent Glioblastoma",
+      "status": "approved",
+      "regimen_summary": "Single-agent treatment of recurrent glioblastoma in adult patients.",
+      "limitations_or_notes": "Indicated for recurrent disease rather than newly diagnosed frontline setting.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": null,
+      "claims": [
+        {
+          "claim_id": "CLM-IND-GBM",
+          "statement": "FDA-approved for the treatment of recurrent glioblastoma in adult patients.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "indication_id": "ind-mrcc",
+      "cancer_type": "Metastatic Renal Cell Carcinoma (mRCC)",
+      "status": "approved",
+      "regimen_summary": "Treatment of metastatic renal cell carcinoma in combination with interferon alfa.",
+      "limitations_or_notes": null,
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": null,
+      "claims": [
+        {
+          "claim_id": "CLM-IND-MRCC",
+          "statement": "FDA-approved in combination with interferon alfa for metastatic renal cell carcinoma.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "indication_id": "ind-cervical",
+      "cancer_type": "Cervical Cancer",
+      "status": "approved",
+      "regimen_summary": "Persistent, recurrent, or metastatic cervical cancer in combination with paclitaxel and cisplatin, or paclitaxel and topotecan.",
+      "limitations_or_notes": null,
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": null,
+      "claims": [
+        {
+          "claim_id": "CLM-IND-CERV",
+          "statement": "FDA-approved for persistent, recurrent, or metastatic cervical cancer with paclitaxel plus cisplatin or paclitaxel plus topotecan.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "indication_id": "ind-ovarian",
+      "cancer_type": "Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+      "status": "approved",
+      "regimen_summary": "Stage III/IV following initial surgical resection (with carboplatin and paclitaxel, followed by single-agent bevacizumab); platinum-resistant recurrent (<=2 prior regimens, with paclitaxel, pegylated liposomal doxorubicin, or topotecan); platinum-sensitive recurrent (with carboplatin + paclitaxel or gemcitabine, followed by single-agent bevacizumab).",
+      "limitations_or_notes": "Timing relative to initial surgical resection requires adherence to >=28-day wound-healing precautions.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": null,
+      "claims": [
+        {
+          "claim_id": "CLM-IND-OVARIAN",
+          "statement": "FDA-approved across Stage III/IV post-resection, platinum-resistant recurrent (<=2 prior regimens), and platinum-sensitive recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer in specified combinations.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI"]
+    },
+    {
+      "indication_id": "ind-hcc",
+      "cancer_type": "Hepatocellular Carcinoma (HCC)",
+      "status": "approved",
+      "regimen_summary": "Unresectable or metastatic hepatocellular carcinoma in combination with atezolizumab (anti-PD-L1 immunotherapy) for patients who have not received prior systemic therapy.",
+      "limitations_or_notes": "Demonstrates clinical synergy between anti-VEGF vessel modulation and immune checkpoint blockade.",
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_note": "Supported by the IMbrave150 Phase III trial (Finn et al., 2020) and approved by FDA in May 2020.",
+      "claims": [
+        {
+          "claim_id": "CLM-IND-HCC",
+          "statement": "FDA-approved in combination with atezolizumab for patients with unresectable or metastatic HCC without prior systemic therapy.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "current_regulatory",
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": ["REF-FDA-PI", "REF-FINN-2020"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-FDA-PI", "REF-FINN-2020"]
+    },
+    {
+      "indication_id": "ind-mbc-withdrawn",
+      "cancer_type": "HER2-Negative Metastatic Breast Cancer",
+      "status": "withdrawn_historical",
+      "regimen_summary": "Previously granted FDA Accelerated Approval (February 2008) in combination with paclitaxel; REVOKED by FDA on November 18, 2011.",
+      "limitations_or_notes": "NOT an active FDA-approved indication. Included to accurately document regulatory history and evidence-based withdrawal when confirmatory trials (AVADO, RIBBON-1) did not confirm overall survival benefit over serious adverse risks.",
+      "applicable_label_version": null,
+      "historical_note": "Important regulatory case study: progression-free survival in E2100 was not confirmed with overall survival benefit in subsequent confirmatory studies, resulting in formal withdrawal under 21 CFR 601 Subpart E.",
+      "claims": [
+        {
+          "claim_id": "CLM-IND-MBC-HIST",
+          "statement": "FDA granted accelerated approval for HER2-negative metastatic breast cancer in February 2008 and revoked that indication in November 2011 after confirmatory trials failed to confirm overall survival benefit.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "historical_regulatory",
+          "applicable_label_version": null,
+          "citation_ids": ["REF-FDA-MBC-2011"],
+          "is_boundary_statement": true
+        }
+      ],
+      "citation_ids": ["REF-FDA-MBC-2011"]
+    },
+    {
+      "indication_id": "ind-biosimilar-context",
+      "cancer_type": "Biosimilar Context & Off-Label Ocular Lineage",
+      "status": "investigational_context",
+      "regimen_summary": "Multiple FDA- and EMA-approved bevacizumab biosimilars (e.g., bevacizumab-awwb [Mvasi], bevacizumab-bvzr [Zirabev]) share the same VEGF-A mechanism. Separately, VEGF-A biology enabled ophthalmic anti-VEGF agents (such as ranibizumab, engineered from the same parent antibody lineage) for wet age-related macular degeneration.",
+      "limitations_or_notes": "Ophthalmic uses involve dedicated ocular formulations/agents or specialized clinical practice; Avastin is FDA-labeled strictly for oncology intravenous infusion.",
+      "applicable_label_version": "EMA EPAR EMEA/H/C/000582",
+      "historical_note": "Illustrates how mechanistic discovery in tumour angiogenesis reshaped retinal medicine.",
+      "claims": [
+        {
+          "claim_id": "CLM-IND-BIOSIM",
+          "statement": "Approved bevacizumab biosimilars share the same VEGF-A target and mechanism, while VEGF-A discovery also transformed retinal vascular disease therapy.",
+          "epistemic_tier": "established_fact",
+          "regulatory_scope": "none",
+          "applicable_label_version": null,
+          "citation_ids": ["REF-EMA-EPAR", "REF-APTE-2019"],
+          "is_boundary_statement": false
+        }
+      ],
+      "citation_ids": ["REF-EMA-EPAR", "REF-APTE-2019"]
+    }
+  ]
+}

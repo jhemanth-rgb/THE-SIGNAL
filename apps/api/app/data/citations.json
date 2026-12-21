@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "2026.12.21-stage4",
+  "items": [
+    {
+      "citation_id": "REF-FDA-PI",
+      "title": "AVASTIN (bevacizumab) injection, for intravenous use — FDA Prescribing Information (BLA 125085)",
+      "authors_or_organization": "U.S. Food and Drug Administration / Genentech, Inc.",
+      "publication_date": "2026-10",
+      "journal_or_authority": "U.S. Food and Drug Administration (BLA 125085)",
+      "doi": null,
+      "pmid": null,
+      "pdb_id": null,
+      "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125085",
+      "source_type": "regulatory_label",
+      "label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "historical_context": null,
+      "supported_claims": [
+        "Recombinant humanized monoclonal IgG1 antibody, ~149 kDa, produced in CHO cells",
+        "Binds human VEGF and prevents interaction with Flt-1 (VEGFR-1) and KDR (VEGFR-2) on endothelial cells",
+        "Seven currently approved adult indications and adjuvant colon cancer limitation of use",
+        "Intravenous infusion only: 90 min initial, 60 min second, 30 min subsequent if tolerated",
+        "Mean terminal elimination half-life approximately 20 days (range 11-50 days)",
+        "Boxed Warnings: GI perforations (0.3%-3%), surgery/wound healing (>=28-day pre/post-op hold), severe/fatal hemorrhage"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-FDA-MBC-2011",
+      "title": "FDA Commissioner Decision: Withdrawal of Approval of Metastatic Breast Cancer Indication for Avastin (bevacizumab)",
+      "authors_or_organization": "U.S. Food and Drug Administration (Office of the Commissioner)",
+      "publication_date": "2011-11-18",
+      "journal_or_authority": "U.S. Food and Drug Administration (21 CFR 601 Subpart E)",
+      "doi": null,
+      "pmid": null,
+      "pdb_id": null,
+      "official_url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/avastin-bevacizumab-information",
+      "source_type": "regulatory_historical",
+      "label_version": null,
+      "historical_context": "Accelerated approval granted February 2008 with paclitaxel for HER2-negative metastatic breast cancer based on E2100 PFS; revoked November 18, 2011 after AVADO and RIBBON-1 failed to confirm overall survival benefit alongside serious toxicities.",
+      "supported_claims": [
+        "Accelerated approval for HER2-negative metastatic breast cancer (Feb 2008) was revoked in November 2011",
+        "Confirmatory trials did not confirm an overall survival benefit sufficient to outweigh serious adverse risks"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-EMA-EPAR",
+      "title": "Avastin (bevacizumab) — European Public Assessment Report (EPAR)",
+      "authors_or_organization": "European Medicines Agency (EMA)",
+      "publication_date": "2024-07",
+      "journal_or_authority": "European Medicines Agency (EMEA/H/C/000582)",
+      "doi": null,
+      "pmid": null,
+      "pdb_id": null,
+      "official_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avastin",
+      "source_type": "regulatory_assessment",
+      "label_version": "EMA EPAR EMEA/H/C/000582",
+      "historical_context": null,
+      "supported_claims": [
+        "Centralized European regulatory assessment confirming bevacizumab IV mechanism and biosimilar reference framework",
+        "Multiple biosimilars (e.g., Mvasi, Zirabev) share the same VEGF-A target and mechanism"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-FOLKMAN-1971",
+      "title": "Tumor angiogenesis: therapeutic implications",
+      "authors_or_organization": "Folkman J",
+      "publication_date": "1971-11-18",
+      "journal_or_authority": "New England Journal of Medicine (285(21):1182-1186)",
+      "doi": "10.1056/NEJM197111182852108",
+      "pmid": "4938153",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/4938153/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Solid tumours depend on recruiting new blood vessels (angiogenesis) to grow beyond a ~1-2 mm3 diffusion limit",
+        "Conceptual origin of targeting tumour blood-vessel recruitment rather than tumour cells directly"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-SENGER-1983",
+      "title": "Tumor cells secrete a vascular permeability factor that promotes accumulation of ascites fluid",
+      "authors_or_organization": "Senger DR, Galli SJ, Dvorak AM, Perruzzi CA, Harvey VS, Dvorak HF",
+      "publication_date": "1983-02-25",
+      "journal_or_authority": "Science (219(4587):983-985)",
+      "doi": "10.1126/science.6823562",
+      "pmid": "6823562",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/6823562/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Tumour-secreted Vascular Permeability Factor (VPF, later identified as VEGF-A) markedly increases microvascular leakiness"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-FERRARA-1989",
+      "title": "Pituitary follicular cells secrete a novel heparin-binding growth factor specific for vascular endothelial cells",
+      "authors_or_organization": "Ferrara N, Henzel WJ",
+      "publication_date": "1989-06-15",
+      "journal_or_authority": "Biochemical and Biophysical Research Communications (161(2):851-858)",
+      "doi": "10.1016/0006-291x(89)92678-8",
+      "pmid": "2735925",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/2735925/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Isolation and cloning of VEGF as a potent mitogen selective for vascular endothelial cells"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-PRESTA-1997",
+      "title": "Humanization of an anti-vascular endothelial growth factor monoclonal antibody for the therapy of solid tumors and other disorders",
+      "authors_or_organization": "Presta LG, Chen H, O'Connor SJ, Chisholm V, Meng YG, Krummen L, Winkler M, Ferrara N",
+      "publication_date": "1997-10-15",
+      "journal_or_authority": "Cancer Research (57(20):4593-4599)",
+      "doi": null,
+      "pmid": "9377574",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/9377574/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Bevacizumab was humanized from murine parental antibody A.4.6.1",
+        "Composed of ~93% human IgG1 framework/constant sequence and ~7% murine CDR/loop residues"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-MULLER-1998",
+      "title": "VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex at 2.4 A resolution and mutational analysis of the interface",
+      "authors_or_organization": "Muller YA, Chen Y, Christinger HW, Li B, Cunningham BC, Lowman HB, de Vos AM",
+      "publication_date": "1998-09-15",
+      "journal_or_authority": "Structure (6(9):1153-1167)",
+      "doi": "10.1016/s0969-2126(98)00116-6",
+      "pmid": "9753694",
+      "pdb_id": "1BJ1",
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/9753694/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "VEGF-A is an antiparallel homodimer with two symmetric receptor-binding poles",
+        "Two humanized Fab fragments bind symmetrically to the two poles of VEGF-A (PDB 1BJ1, 2.4 A)",
+        "Steric occlusion of the VEGFR-1 and VEGFR-2 binding interface explains receptor blockade"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-SIMONS-2016",
+      "title": "Mechanisms and regulation of endothelial VEGF receptor signalling",
+      "authors_or_organization": "Simons M, Gordon E, Claesson-Welsh L",
+      "publication_date": "2016-10",
+      "journal_or_authority": "Nature Reviews Molecular Cell Biology (17(10):611-625)",
+      "doi": "10.1038/nrm.2016.87",
+      "pmid": "27461391",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/27461391/",
+      "source_type": "peer_reviewed_review",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "VEGFR-2 (KDR) is the primary angiogenic receptor tyrosine kinase; VEGFR-1 (Flt-1) binds tightly with weak kinase activity and acts as a modulator/decoy",
+        "VEGF-A dimer bridges two VEGFR-2 monomers, triggering trans-autophosphorylation at Tyr1175, Tyr951, and Tyr1054/1059",
+        "Downstream cascades include PLCgamma-PKC-MAPK/ERK (proliferation), PI3K-Akt (survival), and Src/eNOS/Ca2+ (permeability and migration)"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-APTE-2019",
+      "title": "VEGF in Signaling and Disease: Beyond Discovery and Development",
+      "authors_or_organization": "Apte RS, Chen DS, Ferrara N",
+      "publication_date": "2019-03-07",
+      "journal_or_authority": "Cell (176(6):1248-1264)",
+      "doi": "10.1016/j.cell.2019.01.021",
+      "pmid": "30849371",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/30849371/",
+      "source_type": "peer_reviewed_review",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Hypoxia stabilizes HIF-1alpha to induce VEGFA gene transcription",
+        "Alternative splicing generates matrix-binding VEGF165 and freely diffusible VEGF121 isoforms",
+        "VEGF biology is essential for physiological repair and also reshaped retinal vascular disease therapy"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-HURWITZ-2004",
+      "title": "Bevacizumab plus irinotecan, fluorouracil, and leucovorin for metastatic colorectal cancer",
+      "authors_or_organization": "Hurwitz H, Fehrenbacher L, Novotny W, Cartwright T, Hainsworth J, Heim W, et al.",
+      "publication_date": "2004-06-03",
+      "journal_or_authority": "New England Journal of Medicine (350(23):2335-2342)",
+      "doi": "10.1056/NEJMoa032691",
+      "pmid": "15175438",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/15175438/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Adding bevacizumab to IFL chemotherapy improved survival in first-line metastatic colorectal cancer",
+        "Supported the landmark February 26, 2004 FDA approval as the first angiogenesis inhibitor"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-WILLETT-2004",
+      "title": "Direct evidence that the VEGF-specific antibody bevacizumab has antivascular effects in human rectal cancer",
+      "authors_or_organization": "Willett CG, Boucher Y, Di Tomaso E, Duda DG, Munn LL, Tong RT, et al.",
+      "publication_date": "2004-02",
+      "journal_or_authority": "Nature Medicine (10(2):145-147)",
+      "doi": "10.1038/nm988",
+      "pmid": "14745444",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/14745444/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "First-in-human direct evidence that bevacizumab decreases tumour microvascular density, permeability, and interstitial fluid pressure"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-JAIN-2005",
+      "title": "Normalization of tumor vasculature: an emerging concept in antiangiogenic therapy",
+      "authors_or_organization": "Jain RK",
+      "publication_date": "2005-01-07",
+      "journal_or_authority": "Science (307(5706):58-62)",
+      "doi": "10.1126/science.1104819",
+      "pmid": "15637262",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/15637262/",
+      "source_type": "peer_reviewed_review",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "Tumour vessels are structurally tortuous, leaky, and create high interstitial fluid pressure",
+        "Anti-VEGF therapy can transiently normalize surviving vessels during a therapeutic window, aiding delivery of partner drugs and oxygen; tumours can also adapt via alternative pathways"
+      ],
+      "access_date": "2026-12-21"
+    },
+    {
+      "citation_id": "REF-FINN-2020",
+      "title": "Atezolizumab plus Bevacizumab in Unresectable Hepatocellular Carcinoma",
+      "authors_or_organization": "Finn RS, Qin S, Ikeda M, Galle PR, Ducreux M, Kim TY, et al.",
+      "publication_date": "2020-05-14",
+      "journal_or_authority": "New England Journal of Medicine (382(20):1894-1905)",
+      "doi": "10.1056/NEJMoa1915745",
+      "pmid": "32402160",
+      "pdb_id": null,
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+      "source_type": "peer_reviewed_primary",
+      "label_version": null,
+      "historical_context": null,
+      "supported_claims": [
+        "IMbrave150 trial established atezolizumab plus bevacizumab in first-line unresectable or metastatic hepatocellular carcinoma"
+      ],
+      "access_date": "2026-12-21"
+    }
+  ]
+}

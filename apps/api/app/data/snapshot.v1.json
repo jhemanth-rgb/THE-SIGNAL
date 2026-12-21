@@ -1,0 +1,1586 @@
+{
+  "api_version": "v1",
+  "applicable_fda_label": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+  "content_hash": "8368fd7608a83e0c3b9af66e0257de788ce6b941c08a365f0452f68dce756571",
+  "counts": {
+    "chapters": 8,
+    "citations": 14,
+    "claims": 39,
+    "glossary_terms": 12,
+    "indications": 9,
+    "mechanism_steps": 6
+  },
+  "dataset_version": "2026.12.21-stage4",
+  "payload": {
+    "chapters": {
+      "dataset_version": "2026.12.21-stage4",
+      "items": [
+        {
+          "chapter_id": "prologue",
+          "chapter_title": "Two Millimetres",
+          "citation_ids": [
+            "REF-FOLKMAN-1971",
+            "REF-APTE-2019"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-FOLKMAN-1971"
+              ],
+              "claim_id": "CLM-PRO-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Solid tumours cannot grow substantially beyond roughly 1-2 mm3 without recruiting new blood vessels because passive oxygen diffusion becomes limiting."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-APTE-2019"
+              ],
+              "claim_id": "CLM-PRO-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Hypoxia stabilizes HIF-1alpha, activating transcription and secretion of VEGF-A."
+            }
+          ],
+          "deep_science_explanation": "As Judah Folkman proposed in 1971, avascular solid tumours face a diffusion limit around 1-2 mm3. Intratumoural hypoxia stabilizes Hypoxia-Inducible Factor 1-alpha (HIF-1alpha), which translocates to the nucleus and drives transcription of the VEGFA gene to initiate the angiogenic switch.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "PageDown / ArrowDown advances narrative scroll",
+            "primary_interaction": "Scroll-driven expansion across the 2 mm oxygen diffusion threshold.",
+            "reduced_motion_behavior": "Static 2 mm comparison frame with crisp opacity crossfade.",
+            "secondary_controls": [
+              "Plain English / Deep Science toggle",
+              "Begin the Story anchor"
+            ]
+          },
+          "narrative": "Every living cell needs oxygen—and beyond roughly one to two millimetres across, passive diffusion can no longer feed cells at the core. To grow further, a tumour triggers a biological alarm asking nearby blood vessels to build new supply lines.",
+          "order": 0,
+          "plain_language_explanation": "Healthy cells normally live within hair's-breadth reach of tiny blood vessels called capillaries. When a cluster of tumour cells expands past roughly the size of a sesame seed (1-2 mm3), its inner cells run short on oxygen. Low-oxygen sensors inside those cells respond by flooding the surrounding tissue with a chemical call for new blood vessels.",
+          "subtitle": "Why a growing cluster of cells runs out of oxygen and calls for new blood vessels",
+          "visual_direction": {
+            "actors": [
+              "cell_cluster",
+              "two_mm_scale_ring",
+              "quiescent_capillary"
+            ],
+            "palette_emphasis": "obsidian_to_hypoxic_amber",
+            "scale_disclosure": "Conceptual tissue scale illustrating the ~1-2 mm diffusion limit.",
+            "scene_type": "2d_optical_plate",
+            "stage_mode": "full_bleed_opening"
+          },
+          "visual_metaphor_note": "Visual metaphor: The expanding cell cluster warms from cool slate to amber inside a calibrated 2 mm ring and emits concentric pulse rings toward a quiet capillary."
+        },
+        {
+          "chapter_id": "chapter-01",
+          "chapter_title": "The Distress Signal: VEGF-A",
+          "citation_ids": [
+            "REF-SENGER-1983",
+            "REF-FERRARA-1989",
+            "REF-MULLER-1998",
+            "REF-APTE-2019"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-SENGER-1983",
+                "REF-FERRARA-1989"
+              ],
+              "claim_id": "CLM-CH01-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A (identical to tumour-secreted Vascular Permeability Factor) is an endothelial-selective mitogen and permeability regulator."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-MULLER-1998",
+                "REF-APTE-2019"
+              ],
+              "claim_id": "CLM-CH01-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A is an antiparallel homodimer with two symmetric receptor-binding poles; isoforms include matrix-anchoring VEGF165 and diffusible VEGF121."
+            }
+          ],
+          "deep_science_explanation": "Originally discovered as Vascular Permeability Factor (Senger et al., 1983) and isolated as VEGF (Ferrara & Henzel, 1989), VEGF-A is secreted as an antiparallel homodimer with two symmetric receptor-binding poles. Alternative splicing produces isoforms such as heparin-binding VEGF165 (forming localized matrix gradients) and freely diffusible VEGF121.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "Tab and Enter inspect dimer poles and isoform toggle",
+            "primary_interaction": "Inspect Pole A / Pole B docking geometry and toggle VEGF165 vs. VEGF121 diffusion.",
+            "reduced_motion_behavior": "Rotation pauses; poles remain highlighted with clear callouts.",
+            "secondary_controls": [
+              "Isoform toggle (VEGF165 / VEGF121)",
+              "Inline citation pill"
+            ]
+          },
+          "narrative": "That molecular call for new blood vessels is VEGF-A—a twin-halved protein messenger with two identical docking ends.",
+          "order": 1,
+          "plain_language_explanation": "VEGF-A (Vascular Endothelial Growth Factor A) is not a rogue toxin; it is a natural messenger your body normally uses to grow blood vessels during wound healing. What makes VEGF-A mechanically special is its shape: it travels as a matched pair (a homodimer), leaving two identical docking ends pointing outward so it can grab two vessel receivers at the same time.",
+          "subtitle": "Mechanism Step 1 — A two-sided molecular beacon",
+          "visual_direction": {
+            "actors": [
+              "vegfa_homodimer",
+              "isoform_matrix_grid"
+            ],
+            "palette_emphasis": "amber_specimen_on_obsidian",
+            "scale_disclosure": "Molecular schematic illustrating symmetric homodimer poles.",
+            "scene_type": "split_stage_optical_specimen",
+            "stage_mode": "isolated_vegfa_dimer"
+          },
+          "visual_metaphor_note": "Visual metaphor: VEGF-A is rendered as a warm amber two-lobed glass beacon with glowing polar rims indicating its symmetric receptor-docking surfaces."
+        },
+        {
+          "chapter_id": "chapter-02",
+          "chapter_title": "The Vessel Wall & Its Receivers",
+          "citation_ids": [
+            "REF-SIMONS-2016",
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-SIMONS-2016",
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-CH02-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Endothelial cells express VEGFR-2 (KDR), the primary angiogenic signalling receptor, and VEGFR-1 (Flt-1), which binds VEGF-A with high affinity and weak kinase activity as a modulator/decoy."
+            }
+          ],
+          "deep_science_explanation": "Vascular endothelial cells express transmembrane receptor tyrosine kinases VEGFR-2 (KDR/Flk-1) and VEGFR-1 (Flt-1). Unbound VEGFR-2 monomers expose extracellular immunoglobulin-like domains (D2-D3 bind VEGF-A) while intracellular kinase domains stay inactive. VEGFR-1 exhibits higher VEGF-A affinity (~10-fold) but weak kinase output, serving largely as a decoy/modulator.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "ArrowLeft / ArrowRight switches receptor inspector focus",
+            "primary_interaction": "Select VEGFR-2 vs. VEGFR-1 on the vessel membrane to compare receptor roles.",
+            "reduced_motion_behavior": "Static laminar vessel diagram with crisp selection highlights.",
+            "secondary_controls": [
+              "Receptor inspector tabs"
+            ]
+          },
+          "narrative": "Every blood vessel is lined with specialized endothelial cells carrying molecular receivers—chiefly VEGFR-2—waiting to detect VEGF-A.",
+          "order": 2,
+          "plain_language_explanation": "The smooth inner wall of a blood vessel is built from a single thin layer of endothelial cells. Extending through their outer surface are sensor locks called VEGF receptors. VEGFR-2 is the primary 'build-a-vessel' switch, while its neighbour VEGFR-1 grabs VEGF-A tightly with very weak internal signalling—acting mainly as a built-in sponge that prevents overreaction.",
+          "subtitle": "Mechanism Step 2 — Endothelial gatekeepers on nearby capillaries",
+          "visual_direction": {
+            "actors": [
+              "endothelial_monolayer",
+              "vegfr2_monomers",
+              "vegfr1_decoys",
+              "laminar_blood_cells"
+            ],
+            "palette_emphasis": "jade_teal_baseline",
+            "scale_disclosure": "Conceptual cross-section of endothelial lining (not to relative atomic scale).",
+            "scene_type": "split_stage_cross_section",
+            "stage_mode": "endothelial_membrane_idle"
+          },
+          "visual_metaphor_note": "Visual metaphor: Calm jade-teal endothelial cells form an ordered vascular ribbon topped with unlit twin-fork VEGFR-2 receivers."
+        },
+        {
+          "chapter_id": "chapter-03",
+          "chapter_title": "The Switch Flips",
+          "citation_ids": [
+            "REF-SIMONS-2016",
+            "REF-JAIN-2005",
+            "REF-SENGER-1983"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-SIMONS-2016"
+              ],
+              "claim_id": "CLM-CH03-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "One VEGF-A homodimer bridges two VEGFR-2 monomers, driving phosphorylation at Tyr1175 and Tyr951 and downstream PLCgamma/ERK, PI3K/Akt, and Src/eNOS cascades."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-JAIN-2005",
+                "REF-SENGER-1983"
+              ],
+              "claim_id": "CLM-CH03-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Unrestrained tumour VEGF-A signalling produces tortuous, leaky blood vessels and elevated interstitial fluid pressure."
+            }
+          ],
+          "deep_science_explanation": "VEGF-A-induced VEGFR-2 dimerization triggers trans-autophosphorylation at tyrosine residues including Tyr1175, Tyr951, and Tyr1054/1059, activating PLCgamma-DAG-PKC-MAPK/ERK (proliferation), PI3K-Akt (survival), and TSAd/Src plus eNOS/NO and Ca2+ (junctional disassembly and vascular permeability).",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "Number keys 1-3 or buttons step through receptor activation",
+            "primary_interaction": "Step through sub-stages: (1) Bridge, (2) Phosphorylate, (3) Sprout & Leak.",
+            "reduced_motion_behavior": "Instant state switch across the three activation frames without pulse loops.",
+            "secondary_controls": [
+              "3-step phase pills",
+              "Deep Science pathway overlay"
+            ]
+          },
+          "narrative": "When one VEGF-A dimer pulls two VEGFR-2 receivers together, it flips a three-part switch inside the vessel cell—driving cell division, survival, and leakiness.",
+          "order": 3,
+          "plain_language_explanation": "Because VEGF-A has two matching ends, a single VEGF-A molecule bridges two VEGFR-2 receivers side by side. That pairing flips an internal switch sending three orders into the blood vessel cell: multiply, stay alive, and loosen the tight seams between cells so new vessel sprouts can push out. When a tumour floods the area with VEGF-A, vessels grow rushed, tangled, and leaky—building fluid back-pressure inside the tumour.",
+          "subtitle": "Mechanism Step 3 — Receptor bridging, downstream signals, and leaky tumour vessels",
+          "visual_direction": {
+            "actors": [
+              "vegfa_homodimer",
+              "vegfr2_dimer",
+              "intracellular_cascade_tracks",
+              "sprouting_leaky_vessel"
+            ],
+            "palette_emphasis": "amber_to_coral_activation",
+            "scale_disclosure": "Combined molecular receptor bridge and endothelial wall response.",
+            "scene_type": "split_stage_r3f_and_svg",
+            "stage_mode": "vegfr2_activation_cascade"
+          },
+          "visual_metaphor_note": "Visual metaphor: Amber VEGF-A bridges two jade-teal receivers, sparking three downward intracellular filament tracks while vessel seams widen and sprout irregular side-branches."
+        },
+        {
+          "chapter_id": "chapter-04",
+          "chapter_title": "Enter the Intercept: Bevacizumab",
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-PRESTA-1997",
+            "REF-MULLER-1998"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-PRESTA-1997"
+              ],
+              "claim_id": "CLM-CH04-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab is a ~149 kDa recombinant humanized monoclonal IgG1 antibody (~93% human, ~7% murine CDRs from A.4.6.1) manufactured in CHO cells."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-MULLER-1998",
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-CH04-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "X-ray crystal structure PDB 1BJ1 demonstrates two Fab arms capping the two symmetric receptor-binding poles of VEGF-A to sterically block receptor binding."
+            },
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-CH04-03",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab neutralizes extracellular VEGF-A and does not directly kill tumour cells or bind endothelial receptors."
+            }
+          ],
+          "deep_science_explanation": "Humanized from murine antibody A.4.6.1 (Presta et al., 1997; ~93% human IgG1 framework/Fc, ~7% murine CDRs), bevacizumab is produced in CHO cells (~149 kDa). Crystal structure PDB 1BJ1 at 2.4 A (Muller et al., 1998) reveals two Fab fragments binding symmetrically to the two poles of homodimeric VEGF-A, sterically occluding the VEGFR-1/VEGFR-2 binding epitopes.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "Buttons toggle Docked vs. Unbound and Human/Murine highlight",
+            "primary_interaction": "Orbit the 3D Fab-VEGF-A intercept complex and toggle 93% Human / 7% Murine highlighting.",
+            "reduced_motion_behavior": "Displays clean 2D/static SVG structural plate of PDB 1BJ1 binding topology.",
+            "secondary_controls": [
+              "Highlight 93% / 7% regions",
+              "Dock / Undock comparison toggle",
+              "2D SVG fallback mode"
+            ]
+          },
+          "narrative": "Bevacizumab is a Y-shaped humanized antibody that latches onto both docking ends of VEGF-A in open space—never touching cancer cells or vessel receptors directly.",
+          "order": 4,
+          "plain_language_explanation": "To intercept the VEGF-A signal without triggering a strong immune backlash, scientists designed bevacizumab as a ~149 kDa Y-shaped antibody made of roughly 93% human protein scaffolding and just 7% mouse-derived fingertips that grip VEGF-A. As confirmed by X-ray crystallography, two antibody arms cap both opposite docking ends of VEGF-A—physically hiding the exact surfaces VEGF-A needs to unlock blood vessel receivers.",
+          "subtitle": "Mechanism Step 4 — Capping VEGF-A in open fluid before it lands",
+          "visual_direction": {
+            "actors": [
+              "bevacizumab_igg1",
+              "vegfa_homodimer",
+              "steric_cap_overlay"
+            ],
+            "palette_emphasis": "ice_cyan_cdr_on_amber_poles",
+            "scale_disclosure": "Structural binding topology modeled after PDB 1BJ1 (2.4 A).",
+            "scene_type": "r3f_3d_molecular_stage",
+            "stage_mode": "1bj1_steric_intercept"
+          },
+          "visual_metaphor_note": "Visual metaphor: Precision silver-slate Y-shaped IgG1 frames with bright ice-cyan CDR tips snap magnetically onto both amber poles of VEGF-A."
+        },
+        {
+          "chapter_id": "chapter-05",
+          "chapter_title": "The Signal Never Lands",
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-MULLER-1998",
+            "REF-WILLETT-2004",
+            "REF-JAIN-2005"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-MULLER-1998"
+              ],
+              "claim_id": "CLM-CH05-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab reduces free VEGF-A available to activate VEGFR-1 and VEGFR-2, inhibiting endothelial proliferation and new blood vessel formation."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-WILLETT-2004",
+                "REF-JAIN-2005"
+              ],
+              "claim_id": "CLM-CH05-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "none",
+              "statement": "Bevacizumab reduced tumour vessel density, permeability, and interstitial fluid pressure in human rectal cancer, supporting transient vascular normalization rather than guaranteed tumour starvation or universal normalization."
+            }
+          ],
+          "deep_science_explanation": "Neutralizing free VEGF-A decreases VEGFR-1/2 occupancy, attenuating PLCgamma/ERK, PI3K/Akt, and Src/eNOS cascades. Human rectal cancer studies (Willett et al., 2004) confirmed decreased microvascular density, permeability, and interstitial fluid pressure. Per Jain (2005), vascular normalization is a transient, context-dependent therapeutic window rather than a permanent or universal effect, and anti-VEGF monotherapy rarely eradicates tumours alone.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "ArrowLeft / ArrowRight adjusts Bevacizumab saturation slider in 5% steps",
+            "primary_interaction": "Scrub Bevacizumab Concentration (0%-100%) or select clinical presets to observe receptor deflection and vessel stabilization.",
+            "reduced_motion_behavior": "Instant deterministic state redraw with deflection arrows and steady telemetry readouts.",
+            "secondary_controls": [
+              "Preset state buttons (0%, Normalization Window, High Saturation)",
+              "Hypoxia mode toggle"
+            ]
+          },
+          "narrative": "With VEGF-A capped, fewer messages land on VEGFR-2—quieting new vessel sprouting and transiently steadying leaky tumour vessels without guaranteeing complete tumour starvation.",
+          "order": 5,
+          "plain_language_explanation": "Capped VEGF-A complexes bounce harmlessly past the blood vessel wall because their docking ends are covered. As VEGFR-2 activation falls, frantic new capillary sprouting slows down. In many studied tumours, surviving leaky vessels also temporarily tighten up ('vascular normalization'), lowering internal fluid pressure so partner chemotherapy or immune cells can enter more effectively—though tumours can still adapt through other signals.",
+          "subtitle": "Mechanism Steps 5 & 6 — Reduced receptor availability and vascular stabilization",
+          "visual_direction": {
+            "actors": [
+              "free_vegfa_pool",
+              "capped_complexes",
+              "vegfr2_array",
+              "lumen_junction_wall"
+            ],
+            "palette_emphasis": "amber_to_calm_teal_transition",
+            "scale_disclosure": "Mechanistic state explorer grounded to relative pathway attenuation (not patient-specific clinical dosing).",
+            "scene_type": "interactive_signal_balance_lab",
+            "stage_mode": "r3f_plus_endothelial_telemetry"
+          },
+          "visual_metaphor_note": "Visual metaphor: Capped amber/cyan complexes deflect cleanly off jade-teal VEGFR-2 stalks; leaky gaps tighten and chaotic eddies smooth into steady laminar flow."
+        },
+        {
+          "chapter_id": "chapter-06",
+          "chapter_title": "Not a Silver Bullet: Clinical Reality, Uses & Risks",
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-FDA-MBC-2011",
+            "REF-HURWITZ-2004",
+            "REF-FINN-2020",
+            "REF-EMA-EPAR"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-HURWITZ-2004",
+                "REF-FINN-2020"
+              ],
+              "claim_id": "CLM-CH06-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab is FDA-approved for seven adult cancer settings, predominantly in combination regimens, and is not indicated for adjuvant colon cancer."
+            },
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-CH06-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Administered strictly by IV infusion (90, 60, then 30 minutes if tolerated) with a ~20-day mean half-life (range 11-50 days)."
+            },
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-CH06-03",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA Boxed Warning highlights GI perforations (0.3%-3%), severe/fatal hemorrhage, and surgical wound-healing complications requiring >=28-day pre- and post-surgery holds."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-FDA-MBC-2011"
+              ],
+              "claim_id": "CLM-CH06-04",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "historical_regulatory",
+              "statement": "FDA accelerated approval in metastatic breast cancer (2008) was revoked in November 2011 after confirmatory trials failed to confirm overall survival benefit."
+            }
+          ],
+          "deep_science_explanation": "Per FDA BLA 125085 (rev. 09/2022), Avastin is approved in seven settings (mCRC, non-squamous NSCLC, recurrent glioblastoma, mRCC with interferon alfa, cervical cancer, epithelial ovarian/fallopian/peritoneal cancer, and first-line HCC with atezolizumab), and is not indicated for adjuvant colon cancer. Historically, accelerated approval for HER2-negative metastatic breast cancer (2008) was revoked in November 2011 when confirmatory trials (AVADO, RIBBON-1) failed to show overall survival benefit over toxicity.",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "Tab and Enter inspect indication cards and Myth/Evidence toggles",
+            "primary_interaction": "Filter/select 7 approved indications vs. 2011 historical withdrawal, and toggle Myth vs. Evidence cards.",
+            "reduced_motion_behavior": "Immediate card state transitions without animated elevation.",
+            "secondary_controls": [
+              "Indication detail selector",
+              "Boxed Warning expandable panel"
+            ]
+          },
+          "narrative": "Because bevacizumab is a signal blocker rather than a standalone cure, its clinical strength lies in careful combination regimens—balanced against systemic effects on healthy healing vessels.",
+          "order": 6,
+          "plain_language_explanation": "In real oncology clinics, bevacizumab is usually paired with chemotherapy or immunotherapy across seven FDA-approved adult cancer settings. It is always given through an intravenous (IV) drip (90 minutes first time, stepping down to 60 and 30 minutes if tolerated) and stays active for weeks (~20-day average half-life). Because healthy tissues also use VEGF-A to repair wounds and maintain vessel walls, treatment must pause at least 28 days before and after surgery and carries serious FDA Boxed Warnings for digestive-tract perforations, wound complications, and severe bleeding.",
+          "subtitle": "Approved combinations, IV infusion schedule, boxed warnings, and evidence boundaries",
+          "visual_direction": {
+            "actors": [
+              "indications_matrix",
+              "iv_infusion_timeline",
+              "boxed_warning_cards",
+              "myth_vs_evidence_cards"
+            ],
+            "palette_emphasis": "warm_archival_stone_high_contrast",
+            "scale_disclosure": "Regulatory summary reflecting FDA Avastin PI (Rev. 09/2022); educational only, not medical advice.",
+            "scene_type": "archival_stone_editorial_grid",
+            "stage_mode": "clinical_indications_and_safety_plates"
+          },
+          "visual_metaphor_note": "Editorial plate switch: Transitions from dark optical stage to warm archival stone (#F3EFE6) plates to clearly demarcate verified clinical and regulatory evidence."
+        },
+        {
+          "chapter_id": "epilogue",
+          "chapter_title": "From an Unlikely Idea to Two Worlds of Medicine",
+          "citation_ids": [
+            "REF-FOLKMAN-1971",
+            "REF-SENGER-1983",
+            "REF-FERRARA-1989",
+            "REF-PRESTA-1997",
+            "REF-MULLER-1998",
+            "REF-HURWITZ-2004",
+            "REF-WILLETT-2004",
+            "REF-JAIN-2005",
+            "REF-APTE-2019",
+            "REF-FINN-2020",
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-HURWITZ-2004",
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-EPI-01",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "historical_regulatory",
+              "statement": "Bevacizumab became the first FDA-approved angiogenesis inhibitor on February 26, 2004 following Hurwitz et al. (2004) in metastatic colorectal cancer."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-APTE-2019"
+              ],
+              "claim_id": "CLM-EPI-02",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A pathway discovery also enabled anti-VEGF therapies in retinal vascular diseases such as wet age-related macular degeneration."
+            }
+          ],
+          "deep_science_explanation": "Key milestones span Folkman (1971), Senger et al. (1983), Ferrara & Henzel (1989), Presta et al. (1997), Muller et al. (1998, PDB 1BJ1), Hurwitz et al. (2004, Feb 26 FDA approval), Willett & Jain (2004-2005 vascular normalization), and Finn et al. (2020 IMbrave150). Ophthalmic anti-VEGF agents including ranibizumab (derived from the same parent Fab lineage) extended VEGF-A blockade to wet age-related macular degeneration (Apte et al., 2019).",
+          "interaction_specification": {
+            "keyboard_shortcut_hint": "Tab through milestone nodes and citation rows",
+            "primary_interaction": "Explore 1971-2020 milestones and click any citation badge to inspect PMID/DOI/regulatory source details.",
+            "reduced_motion_behavior": "Static chronological layout with instant detail inspection.",
+            "secondary_controls": [
+              "Filter citations by source type",
+              "Copy citation text"
+            ]
+          },
+          "narrative": "It took 33 years from Judah Folkman's sceptical 1971 hypothesis to the first FDA-approved angiogenesis inhibitor in 2004—and the same VEGF-A pathway later transformed vision-saving eye medicine.",
+          "order": 7,
+          "plain_language_explanation": "In 1971, targeting a tumour's blood supply instead of the tumour cells themselves was widely doubted. Step by step—from discovering the leaky-vessel signal in 1983, isolating VEGF in 1989, engineering a 93% human antibody in 1997, and solving its atomic clasp in 1998—researchers proved the concept in 2004. Along the way came two remarkable insights: quieting VEGF-A can temporarily fix leaky tumour 'pipes' to help other drugs enter, and blocking the same leaky-vessel signal inside the eye launched modern treatments for blinding retinal diseases.",
+          "subtitle": "Discovery timeline, key scientific insights, and live provenance ledger",
+          "visual_direction": {
+            "actors": [
+              "discovery_timeline_ribbon",
+              "insight_cards",
+              "citation_ledger"
+            ],
+            "palette_emphasis": "obsidian_with_monospace_citation_badges",
+            "scale_disclosure": "Live provenance ledger synchronized with FastAPI content registry.",
+            "scene_type": "chronology_and_provenance_ledger",
+            "stage_mode": "obsidian_editorial_finale"
+          },
+          "visual_metaphor_note": "Dark obsidian closing plates featuring an interactive chronological ribbon and a live claim-to-citation ledger."
+        }
+      ],
+      "schema_version": "1.0.0"
+    },
+    "citations": {
+      "dataset_version": "2026.12.21-stage4",
+      "items": [
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "U.S. Food and Drug Administration / Genentech, Inc.",
+          "citation_id": "REF-FDA-PI",
+          "doi": null,
+          "historical_context": null,
+          "journal_or_authority": "U.S. Food and Drug Administration (BLA 125085)",
+          "label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "official_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125085",
+          "pdb_id": null,
+          "pmid": null,
+          "publication_date": "2026-10",
+          "source_type": "regulatory_label",
+          "supported_claims": [
+            "Recombinant humanized monoclonal IgG1 antibody, ~149 kDa, produced in CHO cells",
+            "Binds human VEGF and prevents interaction with Flt-1 (VEGFR-1) and KDR (VEGFR-2) on endothelial cells",
+            "Seven currently approved adult indications and adjuvant colon cancer limitation of use",
+            "Intravenous infusion only: 90 min initial, 60 min second, 30 min subsequent if tolerated",
+            "Mean terminal elimination half-life approximately 20 days (range 11-50 days)",
+            "Boxed Warnings: GI perforations (0.3%-3%), surgery/wound healing (>=28-day pre/post-op hold), severe/fatal hemorrhage"
+          ],
+          "title": "AVASTIN (bevacizumab) injection, for intravenous use — FDA Prescribing Information (BLA 125085)"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "U.S. Food and Drug Administration (Office of the Commissioner)",
+          "citation_id": "REF-FDA-MBC-2011",
+          "doi": null,
+          "historical_context": "Accelerated approval granted February 2008 with paclitaxel for HER2-negative metastatic breast cancer based on E2100 PFS; revoked November 18, 2011 after AVADO and RIBBON-1 failed to confirm overall survival benefit alongside serious toxicities.",
+          "journal_or_authority": "U.S. Food and Drug Administration (21 CFR 601 Subpart E)",
+          "label_version": null,
+          "official_url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/avastin-bevacizumab-information",
+          "pdb_id": null,
+          "pmid": null,
+          "publication_date": "2011-11-18",
+          "source_type": "regulatory_historical",
+          "supported_claims": [
+            "Accelerated approval for HER2-negative metastatic breast cancer (Feb 2008) was revoked in November 2011",
+            "Confirmatory trials did not confirm an overall survival benefit sufficient to outweigh serious adverse risks"
+          ],
+          "title": "FDA Commissioner Decision: Withdrawal of Approval of Metastatic Breast Cancer Indication for Avastin (bevacizumab)"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "European Medicines Agency (EMA)",
+          "citation_id": "REF-EMA-EPAR",
+          "doi": null,
+          "historical_context": null,
+          "journal_or_authority": "European Medicines Agency (EMEA/H/C/000582)",
+          "label_version": "EMA EPAR EMEA/H/C/000582",
+          "official_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avastin",
+          "pdb_id": null,
+          "pmid": null,
+          "publication_date": "2024-07",
+          "source_type": "regulatory_assessment",
+          "supported_claims": [
+            "Centralized European regulatory assessment confirming bevacizumab IV mechanism and biosimilar reference framework",
+            "Multiple biosimilars (e.g., Mvasi, Zirabev) share the same VEGF-A target and mechanism"
+          ],
+          "title": "Avastin (bevacizumab) — European Public Assessment Report (EPAR)"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Folkman J",
+          "citation_id": "REF-FOLKMAN-1971",
+          "doi": "10.1056/NEJM197111182852108",
+          "historical_context": null,
+          "journal_or_authority": "New England Journal of Medicine (285(21):1182-1186)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/4938153/",
+          "pdb_id": null,
+          "pmid": "4938153",
+          "publication_date": "1971-11-18",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "Solid tumours depend on recruiting new blood vessels (angiogenesis) to grow beyond a ~1-2 mm3 diffusion limit",
+            "Conceptual origin of targeting tumour blood-vessel recruitment rather than tumour cells directly"
+          ],
+          "title": "Tumor angiogenesis: therapeutic implications"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Senger DR, Galli SJ, Dvorak AM, Perruzzi CA, Harvey VS, Dvorak HF",
+          "citation_id": "REF-SENGER-1983",
+          "doi": "10.1126/science.6823562",
+          "historical_context": null,
+          "journal_or_authority": "Science (219(4587):983-985)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/6823562/",
+          "pdb_id": null,
+          "pmid": "6823562",
+          "publication_date": "1983-02-25",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "Tumour-secreted Vascular Permeability Factor (VPF, later identified as VEGF-A) markedly increases microvascular leakiness"
+          ],
+          "title": "Tumor cells secrete a vascular permeability factor that promotes accumulation of ascites fluid"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Ferrara N, Henzel WJ",
+          "citation_id": "REF-FERRARA-1989",
+          "doi": "10.1016/0006-291x(89)92678-8",
+          "historical_context": null,
+          "journal_or_authority": "Biochemical and Biophysical Research Communications (161(2):851-858)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/2735925/",
+          "pdb_id": null,
+          "pmid": "2735925",
+          "publication_date": "1989-06-15",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "Isolation and cloning of VEGF as a potent mitogen selective for vascular endothelial cells"
+          ],
+          "title": "Pituitary follicular cells secrete a novel heparin-binding growth factor specific for vascular endothelial cells"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Presta LG, Chen H, O'Connor SJ, Chisholm V, Meng YG, Krummen L, Winkler M, Ferrara N",
+          "citation_id": "REF-PRESTA-1997",
+          "doi": null,
+          "historical_context": null,
+          "journal_or_authority": "Cancer Research (57(20):4593-4599)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/9377574/",
+          "pdb_id": null,
+          "pmid": "9377574",
+          "publication_date": "1997-10-15",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "Bevacizumab was humanized from murine parental antibody A.4.6.1",
+            "Composed of ~93% human IgG1 framework/constant sequence and ~7% murine CDR/loop residues"
+          ],
+          "title": "Humanization of an anti-vascular endothelial growth factor monoclonal antibody for the therapy of solid tumors and other disorders"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Muller YA, Chen Y, Christinger HW, Li B, Cunningham BC, Lowman HB, de Vos AM",
+          "citation_id": "REF-MULLER-1998",
+          "doi": "10.1016/s0969-2126(98)00116-6",
+          "historical_context": null,
+          "journal_or_authority": "Structure (6(9):1153-1167)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/9753694/",
+          "pdb_id": "1BJ1",
+          "pmid": "9753694",
+          "publication_date": "1998-09-15",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "VEGF-A is an antiparallel homodimer with two symmetric receptor-binding poles",
+            "Two humanized Fab fragments bind symmetrically to the two poles of VEGF-A (PDB 1BJ1, 2.4 A)",
+            "Steric occlusion of the VEGFR-1 and VEGFR-2 binding interface explains receptor blockade"
+          ],
+          "title": "VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex at 2.4 A resolution and mutational analysis of the interface"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Simons M, Gordon E, Claesson-Welsh L",
+          "citation_id": "REF-SIMONS-2016",
+          "doi": "10.1038/nrm.2016.87",
+          "historical_context": null,
+          "journal_or_authority": "Nature Reviews Molecular Cell Biology (17(10):611-625)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/27461391/",
+          "pdb_id": null,
+          "pmid": "27461391",
+          "publication_date": "2016-10",
+          "source_type": "peer_reviewed_review",
+          "supported_claims": [
+            "VEGFR-2 (KDR) is the primary angiogenic receptor tyrosine kinase; VEGFR-1 (Flt-1) binds tightly with weak kinase activity and acts as a modulator/decoy",
+            "VEGF-A dimer bridges two VEGFR-2 monomers, triggering trans-autophosphorylation at Tyr1175, Tyr951, and Tyr1054/1059",
+            "Downstream cascades include PLCgamma-PKC-MAPK/ERK (proliferation), PI3K-Akt (survival), and Src/eNOS/Ca2+ (permeability and migration)"
+          ],
+          "title": "Mechanisms and regulation of endothelial VEGF receptor signalling"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Apte RS, Chen DS, Ferrara N",
+          "citation_id": "REF-APTE-2019",
+          "doi": "10.1016/j.cell.2019.01.021",
+          "historical_context": null,
+          "journal_or_authority": "Cell (176(6):1248-1264)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/30849371/",
+          "pdb_id": null,
+          "pmid": "30849371",
+          "publication_date": "2019-03-07",
+          "source_type": "peer_reviewed_review",
+          "supported_claims": [
+            "Hypoxia stabilizes HIF-1alpha to induce VEGFA gene transcription",
+            "Alternative splicing generates matrix-binding VEGF165 and freely diffusible VEGF121 isoforms",
+            "VEGF biology is essential for physiological repair and also reshaped retinal vascular disease therapy"
+          ],
+          "title": "VEGF in Signaling and Disease: Beyond Discovery and Development"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Hurwitz H, Fehrenbacher L, Novotny W, Cartwright T, Hainsworth J, Heim W, et al.",
+          "citation_id": "REF-HURWITZ-2004",
+          "doi": "10.1056/NEJMoa032691",
+          "historical_context": null,
+          "journal_or_authority": "New England Journal of Medicine (350(23):2335-2342)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/15175438/",
+          "pdb_id": null,
+          "pmid": "15175438",
+          "publication_date": "2004-06-03",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "Adding bevacizumab to IFL chemotherapy improved survival in first-line metastatic colorectal cancer",
+            "Supported the landmark February 26, 2004 FDA approval as the first angiogenesis inhibitor"
+          ],
+          "title": "Bevacizumab plus irinotecan, fluorouracil, and leucovorin for metastatic colorectal cancer"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Willett CG, Boucher Y, Di Tomaso E, Duda DG, Munn LL, Tong RT, et al.",
+          "citation_id": "REF-WILLETT-2004",
+          "doi": "10.1038/nm988",
+          "historical_context": null,
+          "journal_or_authority": "Nature Medicine (10(2):145-147)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/14745444/",
+          "pdb_id": null,
+          "pmid": "14745444",
+          "publication_date": "2004-02",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "First-in-human direct evidence that bevacizumab decreases tumour microvascular density, permeability, and interstitial fluid pressure"
+          ],
+          "title": "Direct evidence that the VEGF-specific antibody bevacizumab has antivascular effects in human rectal cancer"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Jain RK",
+          "citation_id": "REF-JAIN-2005",
+          "doi": "10.1126/science.1104819",
+          "historical_context": null,
+          "journal_or_authority": "Science (307(5706):58-62)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/15637262/",
+          "pdb_id": null,
+          "pmid": "15637262",
+          "publication_date": "2005-01-07",
+          "source_type": "peer_reviewed_review",
+          "supported_claims": [
+            "Tumour vessels are structurally tortuous, leaky, and create high interstitial fluid pressure",
+            "Anti-VEGF therapy can transiently normalize surviving vessels during a therapeutic window, aiding delivery of partner drugs and oxygen; tumours can also adapt via alternative pathways"
+          ],
+          "title": "Normalization of tumor vasculature: an emerging concept in antiangiogenic therapy"
+        },
+        {
+          "access_date": "2026-12-21",
+          "authors_or_organization": "Finn RS, Qin S, Ikeda M, Galle PR, Ducreux M, Kim TY, et al.",
+          "citation_id": "REF-FINN-2020",
+          "doi": "10.1056/NEJMoa1915745",
+          "historical_context": null,
+          "journal_or_authority": "New England Journal of Medicine (382(20):1894-1905)",
+          "label_version": null,
+          "official_url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+          "pdb_id": null,
+          "pmid": "32402160",
+          "publication_date": "2020-05-14",
+          "source_type": "peer_reviewed_primary",
+          "supported_claims": [
+            "IMbrave150 trial established atezolizumab plus bevacizumab in first-line unresectable or metastatic hepatocellular carcinoma"
+          ],
+          "title": "Atezolizumab plus Bevacizumab in Unresectable Hepatocellular Carcinoma"
+        }
+      ],
+      "schema_version": "1.0.0"
+    },
+    "glossary": {
+      "dataset_version": "2026.12.21-stage4",
+      "items": [
+        {
+          "citation_ids": [
+            "REF-FERRARA-1989",
+            "REF-APTE-2019"
+          ],
+          "expanded_name": "Vascular Endothelial Growth Factor A",
+          "plain_definition": "A natural chemical messenger protein released by oxygen-short cells to signal nearby blood vessels to sprout new branches.",
+          "technical_definition": "A secreted homodimeric glycoprotein encoded by VEGFA (notably VEGF165 and VEGF121 splice isoforms) that acts as the primary agonist for VEGFR-1 and VEGFR-2 on vascular endothelial cells.",
+          "term": "VEGF-A",
+          "term_id": "vegf-a"
+        },
+        {
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-PRESTA-1997",
+            "REF-MULLER-1998"
+          ],
+          "expanded_name": "Recombinant Humanized Monoclonal IgG1 Antibody (anti-VEGF-A)",
+          "plain_definition": "An engineered Y-shaped protein medicine (~149 kDa) that latches onto free-floating VEGF-A messengers so they cannot activate blood vessel receivers.",
+          "technical_definition": "A ~149 kDa recombinant humanized IgG1 antibody (~93% human framework/Fc, ~7% murine A.4.6.1 CDRs) produced in CHO cells that binds soluble VEGF-A and sterically blocks receptor engagement.",
+          "term": "Bevacizumab",
+          "term_id": "bevacizumab"
+        },
+        {
+          "citation_ids": [
+            "REF-SIMONS-2016"
+          ],
+          "expanded_name": "Vascular Endothelial Cell",
+          "plain_definition": "The specialized flat cells that form the smooth single-cell-thick inner lining of every blood vessel.",
+          "technical_definition": "Mesoderm-derived monolayer lining the vascular lumen that regulates permeability, vasomotor tone, coagulation, and angiogenic sprouting via receptor tyrosine kinases such as VEGFR-2.",
+          "term": "Endothelial Cell",
+          "term_id": "endothelial-cell"
+        },
+        {
+          "citation_ids": [
+            "REF-SIMONS-2016",
+            "REF-FDA-PI"
+          ],
+          "expanded_name": "Vascular Endothelial Growth Factor Receptor 2 (KDR / Flk-1)",
+          "plain_definition": "The main molecular 'receiver switch' on blood vessel cells that responds to VEGF-A by triggering cell division, survival, and vessel leakiness.",
+          "technical_definition": "Primary angiogenic receptor tyrosine kinase on endothelial cells; ligand-induced dimerization triggers autophosphorylation (including Tyr1175 and Tyr951) and downstream MAPK/ERK, PI3K/Akt, and Src/eNOS cascades.",
+          "term": "VEGFR-2",
+          "term_id": "vegfr-2"
+        },
+        {
+          "citation_ids": [
+            "REF-SIMONS-2016",
+            "REF-APTE-2019"
+          ],
+          "expanded_name": "Vascular Endothelial Growth Factor Receptor 1 (Flt-1)",
+          "plain_definition": "A high-grip companion receiver on blood vessel cells that mostly acts like a sponge/decoy to fine-tune how much VEGF-A reaches VEGFR-2.",
+          "technical_definition": "High-affinity VEGF receptor tyrosine kinase with weak intrinsic kinase activity in adult endothelium; commonly functions as a ligand sink/decoy modulator (especially as soluble sFlt-1).",
+          "term": "VEGFR-1",
+          "term_id": "vegfr-1"
+        },
+        {
+          "citation_ids": [
+            "REF-FOLKMAN-1971",
+            "REF-APTE-2019"
+          ],
+          "expanded_name": "Sprouting Blood Vessel Formation",
+          "plain_definition": "The biological process of growing new tiny blood vessels out of existing ones—essential for healing wounds, and hijacked by growing tumours.",
+          "technical_definition": "Formation of new microvascular sprouts from pre-existing vessels driven by endothelial tip-cell migration, stalk-cell proliferation, and basement membrane remodeling.",
+          "term": "Angiogenesis",
+          "term_id": "angiogenesis"
+        },
+        {
+          "citation_ids": [
+            "REF-APTE-2019"
+          ],
+          "expanded_name": "Low Oxygen Tension & Hypoxia-Inducible Factor 1-alpha",
+          "plain_definition": "An oxygen shortage inside crowded tissue that triggers an internal alarm protein (HIF-1alpha) to turn on VEGF-A production.",
+          "technical_definition": "Reduced tissue partial pressure of oxygen that prevents prolyl-hydroxylase degradation of HIF-1alpha, allowing nuclear translocation and transcriptional activation of VEGFA.",
+          "term": "Hypoxia & HIF-1alpha",
+          "term_id": "hypoxia"
+        },
+        {
+          "citation_ids": [
+            "REF-MULLER-1998"
+          ],
+          "expanded_name": "Two-Part Symmetric Protein Complex",
+          "plain_definition": "A protein built from two identical halves joined together—giving VEGF-A two matching docking ends so it can bridge two receivers at once.",
+          "technical_definition": "Quaternary protein assembly of two identical polypeptide subunits arranged antiparallel in VEGF-A, presenting two symmetric receptor-binding poles.",
+          "term": "Homodimer",
+          "term_id": "homodimer"
+        },
+        {
+          "citation_ids": [
+            "REF-MULLER-1998",
+            "REF-FDA-PI"
+          ],
+          "expanded_name": "Physical Docking-Site Blockade",
+          "plain_definition": "Physically covering the key-shaped part of a molecule so it can no longer fit into its matching lock.",
+          "technical_definition": "Physical overlap of the bevacizumab Fab binding footprint (PDB 1BJ1) with the VEGFR-1/VEGFR-2 binding epitopes at both poles of the VEGF-A homodimer.",
+          "term": "Steric Occlusion",
+          "term_id": "steric-occlusion"
+        },
+        {
+          "citation_ids": [
+            "REF-JAIN-2005",
+            "REF-WILLETT-2004"
+          ],
+          "expanded_name": "Transient Stabilization of Abnormal Tumour Vessels",
+          "plain_definition": "A temporary calming effect where leaky, tangled tumour blood vessels tighten up after VEGF-A signalling is turned down—helping partner medicines flow in better.",
+          "technical_definition": "Transient structural and functional pruning/stabilization of immature tumour microvessels under carefully timed anti-VEGF blockade, reducing permeability and interstitial fluid pressure; not a universal or permanent outcome.",
+          "term": "Vascular Normalization",
+          "term_id": "vascular-normalization"
+        },
+        {
+          "citation_ids": [
+            "REF-JAIN-2005",
+            "REF-WILLETT-2004"
+          ],
+          "expanded_name": "Fluid Back-Pressure Inside Tissue",
+          "plain_definition": "Built-up fluid pressure inside a tumour caused by leaky blood vessels, which pushes incoming medicines back out.",
+          "technical_definition": "Elevated hydrostatic pressure in the tumour interstitium resulting from hyperpermeable neovessels and impaired lymphatic drainage, hindering convective drug transport.",
+          "term": "Interstitial Fluid Pressure",
+          "term_id": "interstitial-fluid-pressure"
+        },
+        {
+          "citation_ids": [
+            "REF-PRESTA-1997",
+            "REF-FDA-PI"
+          ],
+          "expanded_name": "93% Human / 7% Murine Monoclonal Immunoglobulin G1",
+          "plain_definition": "A lab-designed Y-shaped antibody that is mostly human protein (to stay quietly in the bloodstream for weeks) with tiny mouse-derived fingertips that recognize VEGF-A.",
+          "technical_definition": "Recombinant IgG1 engineered from murine mAb A.4.6.1 retaining ~93% human framework/Fc sequence and ~7% murine CDR loops, yielding an average half-life of ~20 days.",
+          "term": "Humanized IgG1 Antibody",
+          "term_id": "humanized-igg1"
+        }
+      ],
+      "schema_version": "1.0.0"
+    },
+    "indications": {
+      "administration_summary": {
+        "citation_ids": [
+          "REF-FDA-PI"
+        ],
+        "half_life_range_days": "11-50 days",
+        "infusion_schedule": [
+          "First infusion: over 90 minutes",
+          "Second infusion: over 60 minutes if first infusion is tolerated",
+          "Subsequent infusions: over 30 minutes if 60-minute infusion is tolerated"
+        ],
+        "mean_half_life_days": 20,
+        "route": "Intravenous (IV) infusion only (do not administer as IV push or bolus)"
+      },
+      "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+      "boxed_warnings": [
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "summary": "Serious and sometimes fatal gastrointestinal perforation occurred in 0.3% to 3% of patients across clinical studies. Permanently discontinue bevacizumab in patients who develop GI perforation.",
+          "title": "Gastrointestinal Perforations",
+          "warning_id": "BW-GI-PERF"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "summary": "Severe and fatal wound healing complications, including wound dehiscence, can occur because VEGF-A is needed for normal tissue repair. Withhold at least 28 days prior to elective surgery and do not initiate for at least 28 days after surgery and until the surgical wound is fully healed.",
+          "title": "Surgery and Wound Healing Complications",
+          "warning_id": "BW-WOUND"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "summary": "Severe or fatal hemorrhage, including hemoptysis, gastrointestinal bleeding, central nervous system hemorrhage, and vaginal bleeding, is increased. Do not administer to patients with serious hemorrhage or recent history of significant hemoptysis.",
+          "title": "Hemorrhage",
+          "warning_id": "BW-HEMORRHAGE"
+        }
+      ],
+      "dataset_version": "2026.12.21-stage4",
+      "items": [
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Metastatic Colorectal Cancer (mCRC)",
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-HURWITZ-2004"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-HURWITZ-2004"
+              ],
+              "claim_id": "CLM-IND-MCRC",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved for first- or second-line metastatic colorectal cancer with IV fluorouracil-based regimens (and second-line post-bevacizumab with fluoropyrimidine-irinotecan/oxaliplatin); not indicated for adjuvant colon cancer."
+            }
+          ],
+          "historical_note": "First approved February 26, 2004 following the Phase III IFL trial (Hurwitz et al., 2004), making bevacizumab the first FDA-approved angiogenesis inhibitor.",
+          "indication_id": "ind-mcrc",
+          "limitations_or_notes": "Limitation of Use: Not indicated for the adjuvant treatment of colon cancer.",
+          "regimen_summary": "First- or second-line in combination with intravenous fluorouracil-based chemotherapy; also second-line after progression on a first-line bevacizumab regimen in combination with fluoropyrimidine-irinotecan- or fluoropyrimidine-oxaliplatin-based chemotherapy.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Non-Squamous Non-Small Cell Lung Cancer (NSCLC)",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-IND-NSCLC",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved in combination with carboplatin and paclitaxel for first-line unresectable, locally advanced, recurrent, or metastatic non-squamous NSCLC."
+            }
+          ],
+          "historical_note": null,
+          "indication_id": "ind-nsclc",
+          "limitations_or_notes": "Restricted to non-squamous histology due to severe/fatal hemoptysis risk in squamous histology.",
+          "regimen_summary": "First-line treatment of unresectable, locally advanced, recurrent, or metastatic non-squamous NSCLC in combination with carboplatin and paclitaxel.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Recurrent Glioblastoma",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-IND-GBM",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved for the treatment of recurrent glioblastoma in adult patients."
+            }
+          ],
+          "historical_note": null,
+          "indication_id": "ind-gbm",
+          "limitations_or_notes": "Indicated for recurrent disease rather than newly diagnosed frontline setting.",
+          "regimen_summary": "Single-agent treatment of recurrent glioblastoma in adult patients.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Metastatic Renal Cell Carcinoma (mRCC)",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-IND-MRCC",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved in combination with interferon alfa for metastatic renal cell carcinoma."
+            }
+          ],
+          "historical_note": null,
+          "indication_id": "ind-mrcc",
+          "limitations_or_notes": null,
+          "regimen_summary": "Treatment of metastatic renal cell carcinoma in combination with interferon alfa.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Cervical Cancer",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-IND-CERV",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved for persistent, recurrent, or metastatic cervical cancer with paclitaxel plus cisplatin or paclitaxel plus topotecan."
+            }
+          ],
+          "historical_note": null,
+          "indication_id": "ind-cervical",
+          "limitations_or_notes": null,
+          "regimen_summary": "Persistent, recurrent, or metastatic cervical cancer in combination with paclitaxel and cisplatin, or paclitaxel and topotecan.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+          "citation_ids": [
+            "REF-FDA-PI"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-IND-OVARIAN",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved across Stage III/IV post-resection, platinum-resistant recurrent (<=2 prior regimens), and platinum-sensitive recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer in specified combinations."
+            }
+          ],
+          "historical_note": null,
+          "indication_id": "ind-ovarian",
+          "limitations_or_notes": "Timing relative to initial surgical resection requires adherence to >=28-day wound-healing precautions.",
+          "regimen_summary": "Stage III/IV following initial surgical resection (with carboplatin and paclitaxel, followed by single-agent bevacizumab); platinum-resistant recurrent (<=2 prior regimens, with paclitaxel, pegylated liposomal doxorubicin, or topotecan); platinum-sensitive recurrent (with carboplatin + paclitaxel or gemcitabine, followed by single-agent bevacizumab).",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+          "cancer_type": "Hepatocellular Carcinoma (HCC)",
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-FINN-2020"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-FINN-2020"
+              ],
+              "claim_id": "CLM-IND-HCC",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "FDA-approved in combination with atezolizumab for patients with unresectable or metastatic HCC without prior systemic therapy."
+            }
+          ],
+          "historical_note": "Supported by the IMbrave150 Phase III trial (Finn et al., 2020) and approved by FDA in May 2020.",
+          "indication_id": "ind-hcc",
+          "limitations_or_notes": "Demonstrates clinical synergy between anti-VEGF vessel modulation and immune checkpoint blockade.",
+          "regimen_summary": "Unresectable or metastatic hepatocellular carcinoma in combination with atezolizumab (anti-PD-L1 immunotherapy) for patients who have not received prior systemic therapy.",
+          "status": "approved"
+        },
+        {
+          "applicable_label_version": null,
+          "cancer_type": "HER2-Negative Metastatic Breast Cancer",
+          "citation_ids": [
+            "REF-FDA-MBC-2011"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-FDA-MBC-2011"
+              ],
+              "claim_id": "CLM-IND-MBC-HIST",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "historical_regulatory",
+              "statement": "FDA granted accelerated approval for HER2-negative metastatic breast cancer in February 2008 and revoked that indication in November 2011 after confirmatory trials failed to confirm overall survival benefit."
+            }
+          ],
+          "historical_note": "Important regulatory case study: progression-free survival in E2100 was not confirmed with overall survival benefit in subsequent confirmatory studies, resulting in formal withdrawal under 21 CFR 601 Subpart E.",
+          "indication_id": "ind-mbc-withdrawn",
+          "limitations_or_notes": "NOT an active FDA-approved indication. Included to accurately document regulatory history and evidence-based withdrawal when confirmatory trials (AVADO, RIBBON-1) did not confirm overall survival benefit over serious adverse risks.",
+          "regimen_summary": "Previously granted FDA Accelerated Approval (February 2008) in combination with paclitaxel; REVOKED by FDA on November 18, 2011.",
+          "status": "withdrawn_historical"
+        },
+        {
+          "applicable_label_version": "EMA EPAR EMEA/H/C/000582",
+          "cancer_type": "Biosimilar Context & Off-Label Ocular Lineage",
+          "citation_ids": [
+            "REF-EMA-EPAR",
+            "REF-APTE-2019"
+          ],
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-EMA-EPAR",
+                "REF-APTE-2019"
+              ],
+              "claim_id": "CLM-IND-BIOSIM",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Approved bevacizumab biosimilars share the same VEGF-A target and mechanism, while VEGF-A discovery also transformed retinal vascular disease therapy."
+            }
+          ],
+          "historical_note": "Illustrates how mechanistic discovery in tumour angiogenesis reshaped retinal medicine.",
+          "indication_id": "ind-biosimilar-context",
+          "limitations_or_notes": "Ophthalmic uses involve dedicated ocular formulations/agents or specialized clinical practice; Avastin is FDA-labeled strictly for oncology intravenous infusion.",
+          "regimen_summary": "Multiple FDA- and EMA-approved bevacizumab biosimilars (e.g., bevacizumab-awwb [Mvasi], bevacizumab-bvzr [Zirabev]) share the same VEGF-A mechanism. Separately, VEGF-A biology enabled ophthalmic anti-VEGF agents (such as ranibizumab, engineered from the same parent antibody lineage) for wet age-related macular degeneration.",
+          "status": "investigational_context"
+        }
+      ],
+      "misconception_guardrails": [
+        {
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-MULLER-1998"
+          ],
+          "evidence_correction": "Bevacizumab binds extracellular VEGF-A and interferes with endothelial receptor signalling; it is not a direct cytotoxic cancer-cell killer.",
+          "guardrail_id": "GRD-NO-DIRECT-KILL",
+          "misconception": "Bevacizumab directly attacks or poisons tumour cells."
+        },
+        {
+          "citation_ids": [
+            "REF-JAIN-2005",
+            "REF-FDA-PI"
+          ],
+          "evidence_correction": "Tumours can utilize redundant angiogenic pathways or pre-existing vessels, and outcomes are not guaranteed; clinical benefit is predominantly established in combination regimens and varies by indication.",
+          "guardrail_id": "GRD-NO-GUARANTEED-STARVATION",
+          "misconception": "Blocking VEGF-A guarantees complete tumour starvation or cure."
+        },
+        {
+          "citation_ids": [
+            "REF-FDA-PI",
+            "REF-APTE-2019"
+          ],
+          "evidence_correction": "Healthy blood vessels and wound repair also depend on VEGF-A, explaining FDA Boxed Warnings around surgery, GI perforation, and bleeding.",
+          "guardrail_id": "GRD-NOT-TUMOUR-ONLY",
+          "misconception": "Anti-VEGF therapy affects only tumour blood vessels."
+        }
+      ],
+      "schema_version": "1.0.0"
+    },
+    "mechanism": {
+      "dataset_version": "2026.12.21-stage4",
+      "guardrail_summary": "Bevacizumab binds extracellular VEGF-A to interfere with endothelial receptor signalling and tumour-associated blood vessel growth. It does not directly destroy cancer cells and does not guarantee tumour starvation or universal vascular normalization.",
+      "schema_version": "1.0.0",
+      "steps": [
+        {
+          "biological_actor": "VEGF-A (Vascular Endothelial Growth Factor A homodimer)",
+          "biological_consequence": "Extracellular VEGF-A diffuses toward nearby pre-existing capillaries, establishing an angiogenic stimulus gradient.",
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-FOLKMAN-1971",
+                "REF-APTE-2019"
+              ],
+              "claim_id": "CLM-MECH-01A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Solid tumours beyond roughly 1-2 mm3 encounter diffusion-limited hypoxia, stabilizing HIF-1alpha and upregulating VEGF-A secretion."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-MULLER-1998",
+                "REF-FERRARA-1989"
+              ],
+              "claim_id": "CLM-MECH-01B",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A is an antiparallel homodimer displaying two symmetric receptor-binding poles."
+            }
+          ],
+          "description": "Cells experiencing low oxygen (hypoxia, typically beyond ~1-2 mm3 of tissue growth) stabilize HIF-1alpha and secrete VEGF-A, a two-sided protein messenger that requests new blood vessel growth.",
+          "epistemic_status": "established_fact",
+          "guardrail_disclaimer": "VEGF-A is also essential for normal physiological tissue repair and vascular maintenance, not solely tumour biology.",
+          "molecular_interaction": "VEGF-A folds as an antiparallel homodimer presenting two symmetric receptor-binding poles at opposite ends; isoforms such as matrix-anchoring VEGF165 and diffusible VEGF121 establish spatial concentration gradients.",
+          "sequence_order": 1,
+          "step_id": "mech-step-01",
+          "supporting_citations": [
+            "REF-FOLKMAN-1971",
+            "REF-SENGER-1983",
+            "REF-FERRARA-1989",
+            "REF-MULLER-1998",
+            "REF-APTE-2019"
+          ],
+          "title": "The VEGF-A Signalling Molecule",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "absent",
+              "vegfa": "free_emitting_amber_dimers",
+              "vegfr2": "resting_distant"
+            },
+            "animation_cue": "Slow axial rotation highlighting symmetric Pole A and Pole B rims.",
+            "camera_focus": "vegfa_homodimer_poles",
+            "fallback_svg_key": "step_01_vegfa_beacon",
+            "renderer": "r3f_with_svg_fallback"
+          }
+        },
+        {
+          "biological_actor": "Vascular Endothelial Cell Receptors: VEGFR-2 (KDR) & VEGFR-1 (Flt-1)",
+          "biological_consequence": "Endothelial cells remain quiescent with intact cell-to-cell junctions until free VEGF-A dimers bridge receptor pairs.",
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-SIMONS-2016",
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-MECH-02A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGFR-2 (KDR) is the primary receptor tyrosine kinase mediating VEGF-A-driven endothelial proliferation, survival, and permeability, while VEGFR-1 (Flt-1) binds VEGF-A tightly with weak kinase activity and often functions as a decoy/modulator."
+            }
+          ],
+          "description": "Blood vessels are lined by a single layer of endothelial cells displaying transmembrane receivers—chiefly VEGFR-2 (the main angiogenic signalling receptor) alongside VEGFR-1 (a high-affinity modulator/decoy).",
+          "epistemic_status": "established_fact",
+          "guardrail_disclaimer": "Bevacizumab does not bind directly to VEGFR-1 or VEGFR-2.",
+          "molecular_interaction": "Prior to ligand arrival, VEGFR-2 monomers sit in the endothelial plasma membrane with extracellular immunoglobulin-like ligand-binding domains (D2-D3) and inactive intracellular tyrosine kinase domains.",
+          "sequence_order": 2,
+          "step_id": "mech-step-02",
+          "supporting_citations": [
+            "REF-SIMONS-2016",
+            "REF-FDA-PI"
+          ],
+          "title": "The VEGF Receptor on an Endothelial Cell",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "absent",
+              "vegfa": "approaching_from_interstitium",
+              "vegfr2": "unlit_monomers"
+            },
+            "animation_cue": "Calm laminar lumen flow; subtle receptor stalk idle sway.",
+            "camera_focus": "endothelial_membrane_receptors",
+            "fallback_svg_key": "step_02_endothelial_receptors",
+            "renderer": "svg_optical_cross_section"
+          }
+        },
+        {
+          "biological_actor": "VEGF-A–VEGFR-2 Dimerized Complex",
+          "biological_consequence": "Endothelial cells proliferate, loosen intercellular junctions (increasing fluid leakage and interstitial pressure), and sprout new, often structurally chaotic and tortuous tumour-associated vessels.",
+          "claims": [
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-SIMONS-2016"
+              ],
+              "claim_id": "CLM-MECH-03A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A bridges two VEGFR-2 monomers, inducing trans-autophosphorylation at sites such as Tyr1175 and Tyr951 and activating PLCgamma/MAPK-ERK, PI3K/Akt, and Src/eNOS pathways."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-JAIN-2005",
+                "REF-SENGER-1983"
+              ],
+              "claim_id": "CLM-MECH-03B",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Persistent tumour VEGF-A excess drives structurally abnormal, leaky, tortuous blood vessels that elevate interstitial fluid pressure."
+            }
+          ],
+          "description": "One VEGF-A homodimer bridges two VEGFR-2 monomers on the endothelial cell surface, triggering receptor dimerization and intracellular phosphorylation that drives cell division, survival, and vessel permeability.",
+          "epistemic_status": "established_fact",
+          "guardrail_disclaimer": "Excessive VEGF-A creates leaky, inefficient tumour vessels rather than healthy normal vasculature.",
+          "molecular_interaction": "Dimerization activates intracellular kinase domains, phosphorylating tyrosine docking sites (including Tyr1175, Tyr951, and Tyr1054/1059) to recruit PLCgamma-PKC-MAPK/ERK (proliferation), PI3K-Akt (survival), and TSAd/Src plus eNOS/NO (permeability and migration).",
+          "sequence_order": 3,
+          "step_id": "mech-step-03",
+          "supporting_citations": [
+            "REF-SIMONS-2016",
+            "REF-JAIN-2005",
+            "REF-SENGER-1983"
+          ],
+          "title": "Normal Receptor Activation & Downstream Signalling",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "absent",
+              "vegfa": "bridging_vegfr2_dimer",
+              "vegfr2": "phosphorylated_active"
+            },
+            "animation_cue": "Receptors converge, intracellular sparks cascade down three tracks, endothelial junctions widen.",
+            "camera_focus": "vegfr2_dimerization_cascade",
+            "fallback_svg_key": "step_03_receptor_activation",
+            "renderer": "r3f_with_svg_fallback"
+          }
+        },
+        {
+          "biological_actor": "Bevacizumab (~149 kDa Humanized IgG1 Antibody)",
+          "biological_consequence": "VEGF-A is physically capped (sterically occluded) in extracellular space without bevacizumab attaching to cancer cells or endothelial receptors.",
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-PRESTA-1997"
+              ],
+              "claim_id": "CLM-MECH-04A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab is a ~149 kDa recombinant humanized monoclonal IgG1 antibody (~93% human sequence, ~7% murine CDRs derived from A.4.6.1) produced in CHO cells."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-MULLER-1998",
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-MECH-04B",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "none",
+              "statement": "Crystal structure 1BJ1 demonstrates two humanized Fab fragments binding symmetrically to the two poles of homodimeric VEGF-A, sterically occluding receptor-binding epitopes."
+            },
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI"
+              ],
+              "claim_id": "CLM-MECH-04C",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Bevacizumab binds extracellular VEGF-A and does not directly destroy cancer cells."
+            }
+          ],
+          "description": "Bevacizumab circulates in the bloodstream and tissue fluid, using its two engineered Fab arms to bind directly to the opposite docking poles of free VEGF-A.",
+          "epistemic_status": "established_fact",
+          "guardrail_disclaimer": "Bevacizumab neutralizes soluble/accessible VEGF-A; it is not a direct cytotoxic chemotherapy agent.",
+          "molecular_interaction": "Derived from murine mAb A.4.6.1 (~93% human framework/Fc, ~7% murine CDRs), bevacizumab binds VEGF-A epitopes that directly overlap the VEGFR-1 and VEGFR-2 binding surfaces, as shown in the 2.4 A Fab-VEGF-A crystal structure (PDB 1BJ1).",
+          "sequence_order": 4,
+          "step_id": "mech-step-04",
+          "supporting_citations": [
+            "REF-FDA-PI",
+            "REF-PRESTA-1997",
+            "REF-MULLER-1998"
+          ],
+          "title": "Bevacizumab Binding VEGF-A",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "clamping_both_poles",
+              "vegfa": "sterically_capped",
+              "vegfr2": "foreground_unengaged"
+            },
+            "animation_cue": "Y-shaped silver/cyan IgG1 Fab arms snap onto both amber poles of VEGF-A.",
+            "camera_focus": "1bj1_steric_intercept",
+            "fallback_svg_key": "step_04_bevacizumab_intercept",
+            "renderer": "r3f_with_svg_fallback"
+          }
+        },
+        {
+          "biological_actor": "Neutralized Bevacizumab–VEGF-A Complex vs. Unoccupied VEGFR-2",
+          "biological_consequence": "Downstream intracellular activation signals weaken proportionally as free bioactive VEGF-A falls, though complete elimination of all angiogenic signalling is not guaranteed.",
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-MULLER-1998"
+              ],
+              "claim_id": "CLM-MECH-05A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Binding of bevacizumab prevents VEGF-A from interacting with Flt-1 (VEGFR-1) and KDR (VEGFR-2) on endothelial cell surfaces, reducing receptor activation."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-JAIN-2005"
+              ],
+              "claim_id": "CLM-MECH-05B",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "none",
+              "statement": "VEGF-A neutralization reduces VEGFR engagement without guaranteeing total blockade of all parallel or redundant angiogenic pathways in every tumour."
+            }
+          ],
+          "description": "Because bevacizumab physically masks VEGF-A's receptor-binding ends, far less free VEGF-A remains available to bridge and activate VEGFR-1 and VEGFR-2 on endothelial cells.",
+          "epistemic_status": "established_fact",
+          "guardrail_disclaimer": "Reduced VEGF-A availability lowers receptor activation; alternative angiogenic pathways can still exist.",
+          "molecular_interaction": "Sterically occluded VEGF-A cannot engage endothelial VEGFR-1 or VEGFR-2 ligand-binding domains, reducing receptor occupancy, dimerization, and tyrosine autophosphorylation.",
+          "sequence_order": 5,
+          "step_id": "mech-step-05",
+          "supporting_citations": [
+            "REF-FDA-PI",
+            "REF-MULLER-1998",
+            "REF-JAIN-2005"
+          ],
+          "title": "Reduced VEGF-A Availability to Activate Receptors",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "bound_to_vegfa",
+              "vegfa": "capped_deflecting",
+              "vegfr2": "unoccupied_monomers"
+            },
+            "animation_cue": "Capped complexes approach VEGFR-2 forks and cleanly deflect without bridging.",
+            "camera_focus": "deflection_at_receptor_surface",
+            "fallback_svg_key": "step_05_reduced_receptor_engagement",
+            "renderer": "r3f_with_svg_fallback"
+          }
+        },
+        {
+          "biological_actor": "Endothelial Microvasculature & Tumour Microenvironment",
+          "biological_consequence": "New tumour-associated vessel sprouting decreases; in studied clinical settings, surviving vessels transiently stabilize ('vascular normalization'), aiding delivery of co-administered chemotherapy or immunotherapy. Systemic VEGF-A reduction also impairs normal wound healing and vascular integrity.",
+          "claims": [
+            {
+              "applicable_label_version": "BLA 125085 (DailyMed Rev. 10/2026; Sec. 1.1 rev. 09/2022)",
+              "citation_ids": [
+                "REF-FDA-PI",
+                "REF-WILLETT-2004"
+              ],
+              "claim_id": "CLM-MECH-06A",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": false,
+              "regulatory_scope": "current_regulatory",
+              "statement": "Neutralizing VEGF biological activity reduces endothelial cell proliferation and new blood vessel formation in tumour models and clinical settings."
+            },
+            {
+              "applicable_label_version": null,
+              "citation_ids": [
+                "REF-JAIN-2005",
+                "REF-WILLETT-2004"
+              ],
+              "claim_id": "CLM-MECH-06B",
+              "epistemic_tier": "established_fact",
+              "is_boundary_statement": true,
+              "regulatory_scope": "none",
+              "statement": "Vascular normalization is a transient, context-dependent phenomenon observed in clinical and preclinical studies—not a universal or permanent outcome—and blocking VEGF-A does not guarantee complete tumour starvation."
+            }
+          ],
+          "description": "Dampened VEGFR-2 signalling slows endothelial proliferation and new microvascular sprouting and can transiently reduce tumour vessel leakiness and interstitial fluid pressure—supporting partner therapies without guaranteeing tumour starvation.",
+          "epistemic_status": "established_model_with_context",
+          "guardrail_disclaimer": "Bevacizumab is most commonly used in combination regimens and carries boxed warnings for GI perforation, wound healing complications, and hemorrhage.",
+          "molecular_interaction": "Attenuated PLCgamma/ERK, PI3K/Akt, and Src/eNOS cascades reduce endothelial mitogenesis, survival signalling, and junctional permeability.",
+          "sequence_order": 6,
+          "step_id": "mech-step-06",
+          "supporting_citations": [
+            "REF-FDA-PI",
+            "REF-WILLETT-2004",
+            "REF-JAIN-2005",
+            "REF-SIMONS-2016"
+          ],
+          "title": "Reduced Signalling Supporting New Blood Vessel Formation",
+          "visual_representation_instructions": {
+            "actor_states": {
+              "bevacizumab": "interactive_saturation_slider",
+              "vegfa": "concentration_controlled",
+              "vegfr2": "quieted_signalling"
+            },
+            "animation_cue": "Sprouting pauses; leaky cell gaps tighten into steadier laminar flow during normalization window.",
+            "camera_focus": "signal_balance_endothelial_outcome",
+            "fallback_svg_key": "step_06_reduced_angiogenic_signalling",
+            "renderer": "r3f_with_svg_fallback"
+          }
+        }
+      ]
+    }
+  },
+  "schema_version": "1.0.0",
+  "snapshot_format": "the-signal-snapshot-v1"
+}
