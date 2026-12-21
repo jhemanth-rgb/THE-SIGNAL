@@ -9,16 +9,20 @@ interface TopNavBarProps {
   chapters: ChapterRecord[];
   activeChapterId: string;
   readingDepth: ReadingDepth;
+  glossaryCount?: number;
   onChangeReadingDepth: (depth: ReadingDepth) => void;
   onSelectChapter: (chapterId: string) => void;
+  onOpenGlossary?: () => void;
 }
 
 export function TopNavBar({
   chapters,
   activeChapterId,
   readingDepth,
+  glossaryCount = 12,
   onChangeReadingDepth,
   onSelectChapter,
+  onOpenGlossary,
 }: TopNavBarProps) {
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -40,7 +44,7 @@ export function TopNavBar({
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-[var(--bg-hairline-dark)] bg-[rgba(8,11,16,0.92)] backdrop-blur-md">
-        <div className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2.5 sm:h-16 sm:flex-nowrap sm:px-6 sm:py-0 lg:px-12">
+        <div className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-between gap-x-2.5 gap-y-1.5 px-3 py-1.5 sm:h-16 sm:flex-nowrap sm:px-6 sm:py-0 lg:px-12">
           {/* Brand Identity */}
           <div className="flex min-w-0 items-center gap-3">
             <a
@@ -96,14 +100,27 @@ export function TopNavBar({
             })}
           </nav>
 
-          {/* Mobile Chapter Index Button (stays on top row next to THE SIGNAL) */}
-          <div className="flex items-center gap-2 sm:order-3 lg:hidden">
+          {/* Mobile Chapter Index + Glossary Buttons */}
+          <div className="flex items-center gap-1.5 sm:order-3">
+            {onOpenGlossary && (
+              <button
+                type="button"
+                onClick={onOpenGlossary}
+                aria-controls="scientific-glossary-drawer"
+                className="font-mono-specimen inline-flex min-h-[34px] shrink-0 items-center gap-1 whitespace-nowrap rounded border border-[var(--bg-hairline-dark)] px-2.5 text-[10px] uppercase tracking-[0.08em] text-[var(--text-mist)] transition hover:border-[var(--bio-mab-cdr)] hover:text-[var(--text-ivory)] sm:min-h-[36px] sm:text-[11px]"
+              >
+                <span>Glossary</span>
+                <span aria-hidden="true" className="text-[var(--bio-vegfa)]">
+                  {glossaryCount}
+                </span>
+              </button>
+            )}
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
               aria-expanded={drawerOpen}
               aria-controls="chapter-index-drawer"
-              className="font-mono-specimen inline-flex min-h-[38px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded border border-[var(--bg-hairline-dark)] px-3 text-[11px] uppercase tracking-[0.08em] text-[var(--text-ivory)] transition hover:border-[var(--bio-mab-cdr)]"
+              className="font-mono-specimen inline-flex min-h-[34px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded border border-[var(--bg-hairline-dark)] px-2.5 text-[10px] uppercase tracking-[0.08em] text-[var(--text-ivory)] transition hover:border-[var(--bio-mab-cdr)] sm:min-h-[38px] sm:px-3 sm:text-[11px] lg:hidden"
             >
               <span>Chapters</span>
               <span aria-hidden="true" className="text-[var(--bio-mab-cdr)]">
@@ -113,7 +130,7 @@ export function TopNavBar({
           </div>
 
           {/* Reading Depth Toggle (clean second line on mobile <640px, inline on >=640px) */}
-          <div className="flex w-full items-center justify-between border-t border-[var(--bg-hairline-dark)] pt-2 sm:order-2 sm:w-auto sm:border-t-0 sm:pt-0">
+          <div className="flex w-full items-center justify-between border-t border-[var(--bg-hairline-dark)] pt-1.5 sm:order-2 sm:w-auto sm:border-t-0 sm:pt-0">
             <span className="font-mono-specimen text-[10px] uppercase tracking-[0.08em] text-[var(--text-mist)] sm:hidden">
               Reading layer
             </span>
@@ -126,7 +143,7 @@ export function TopNavBar({
                 type="button"
                 aria-pressed={readingDepth === "plain"}
                 onClick={() => onChangeReadingDepth("plain")}
-                className={`min-h-[34px] whitespace-nowrap rounded-sm px-2.5 text-xs font-medium transition ${
+                className={`min-h-[30px] whitespace-nowrap rounded-sm px-2.5 text-[11px] font-medium transition sm:min-h-[34px] sm:text-xs ${
                   readingDepth === "plain"
                     ? "bg-[var(--text-ivory)] text-[var(--bg-obsidian)]"
                     : "text-[var(--text-mist)] hover:text-[var(--text-ivory)]"
@@ -138,7 +155,7 @@ export function TopNavBar({
                 type="button"
                 aria-pressed={readingDepth === "deep"}
                 onClick={() => onChangeReadingDepth("deep")}
-                className={`min-h-[34px] whitespace-nowrap rounded-sm px-2.5 text-xs font-medium transition ${
+                className={`min-h-[30px] whitespace-nowrap rounded-sm px-2.5 text-[11px] font-medium transition sm:min-h-[34px] sm:text-xs ${
                   readingDepth === "deep"
                     ? "bg-[var(--bio-mab-cdr)] text-[var(--bg-obsidian)]"
                     : "text-[var(--text-mist)] hover:text-[var(--text-ivory)]"

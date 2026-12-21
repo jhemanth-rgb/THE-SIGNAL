@@ -1,8 +1,8 @@
 # THE SIGNAL — Stage-by-Stage Delivery Roadmap
 
-**Document Status:** Stage 5A Complete (Deployment Readiness Verified) — Awaiting Approval for Stage 5B Live Deployment  
+**Document Status:** Stage 5C Complete (Experience Polish & Acceptance Verified) — Ready for Explicit Production Deployment Approval
 **Constraint:** **₹0 / $0** total spend across development, hosting, and assets.  
-**Completion Gate:** Stage 0–5A verified (scientific & DailyMed 10/2026 audit, PDB `1BJ1` integrity, `Next.js 15.5.31` / `React 19.1.10`, CSP/headers, WCAG 2.2 AA hardening, `vercel.json` + `railway.toml` + `FREE_TIER_COST_AUDIT.md`); ready for explicit Stage 5B deployment approval.
+**Completion Gate:** Stage 0–5C verified (scientific & DailyMed 10/2026 audit, PDB `1BJ1` 3D framing & integrity, GlossaryDrawer, Before/After qualitative comparison, KnowledgeCheck, `"In 30 Seconds"` closing synthesis, `Next.js 15.5.31` / `React 19.1.10`, `25` backend + `22` frontend tests, 5-viewport browser acceptance across `1440×900`, `1280×800`, `768×1024`, `390×844`, `360×800`); ready for explicit production deployment approval.
 
 ---
 
@@ -16,7 +16,10 @@
 | **Stage 3 & 3.1** *(Done)* | **Autonomous Living Experience & PDB `1BJ1` 3D Stage** | Autonomous `LivingBiologicalCanvas.tsx`, viewport-aware `Molecular1BJ1Viewer.tsx` (`pdb-1bj1.json`), `Molecular1BJ1Fallback.tsx`, scroll choreography | Alive from Frame 1 without clicking Play on desktop & mobile, continuous branching vasculature, real 2.4 Å PDB `1BJ1` 3D/2D viewer, Pause/Resume/Reduced Motion parity. |
 | **Stage 4** *(Done)* | **Scientific Integrity, Security, Accessibility & Hardening** | `SCIENTIFIC_ACCURACY_AUDIT.md`, `ACCESSIBILITY_AUDIT.md`, `SECURITY_AUDIT.md`, `PERFORMANCE_AUDIT.md`, `STAGE4_TEST_REPORT.md` | Patched `Next.js 15.5.31` / `React 19.1.10` / `Zod 4.6.7`, CSP/security headers, DailyMed `10/2026` label update, keyboard 3D rotation & dialog focus restoration, `25` backend + `17` frontend tests passing. |
 | **Stage 5A** *(Done)* | **Vercel + Railway Deployment Readiness** | `DEPLOYMENT_ARCHITECTURE.md`, `VERCEL_DEPLOYMENT_GUIDE.md`, `RAILWAY_DEPLOYMENT_GUIDE.md`, `FREE_TIER_COST_AUDIT.md`, `STAGE5A_READINESS_REPORT.md`, `vercel.json`, `railway.toml` | Verified ₹0 Hobby/Free tier eligibility, resolved dependency paths (`0` critical prod vulns), hardened Python 3.12 Docker proxy/headers, zero-auth public plan. |
-| **Stage 5B** *(Pending Approval)* | **Live Deployment & Production Verification** | Live Railway API + live Vercel frontend + incognito/Lighthouse verification | Public no-sign-in verification and external Lighthouse audit at ₹0. |
+| **Stage 5B** *(Done)* | **Experience Excellence Audit** | `STAGE5B_EXPERIENCE_EXCELLENCE_AUDIT.md`, `STAGE5B_PRIORITY_IMPROVEMENTS.md` | Candid 3-perspective audit (non-scientist, scientist, design/engineering) and P0–P2 improvement roadmap from live browser & codebase inspection. |
+| **Stage 5C** *(Done)* | **Targeted Experience Polish** | `GlossaryDrawer.tsx`, `BeforeAfterComparison.tsx`, `KnowledgeCheck.tsx`, PDB `1BJ1` framing/mobile/disclosure upgrades, `STAGE5C_IMPLEMENTATION_REPORT.md`, `STAGE5C_TEST_REPORT.md` | Fixed `1BJ1` clipping (`330px` mobile width, full complex framing), activated 12-term glossary + citation filters/copy, mobile fold & off-screen standby, Before/After qualitative comparison, and `25` backend + `22` frontend tests passing across 5 viewports. |
+| **Stage 5D** *(Done — Phases 1–3)* | **Cinematic Visual Storytelling Re-Art Direction** | `PrologueTissueEnvironment.tsx`, `VegfaMolecularPortrait.tsx`, `EndothelialMembraneScene.tsx`, `IntracellularCascadeScene.tsx`, elevated Ch. 05–06 & Epilogue, `STAGE5D_*.md` | Transformed Prologue through Epilogue into genuinely scale-distinct scientific environments while keeping Chapter 04 (`PDB 1BJ1`) untouched; `25` backend + `27` frontend tests + 5-viewport browser acceptance passing. |
+| **Stage 6** *(Ready — Release Prep Verified)* | **Release Preparation & Live Deployment** | `STAGE6_RELEASE_READINESS_REPORT.md`, `STAGE6_SECURITY_REVIEW.md`, live Vercel + Railway | Source/dependency/config review complete; awaiting final release commit & public deployment authorization. |
 
 ---
 

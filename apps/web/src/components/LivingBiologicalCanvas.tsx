@@ -366,6 +366,7 @@ export function LivingBiologicalCanvas({
       // Compute continuous physiological parameters
       const isPrologue = chapterId === "prologue";
       const isCh1 = chapterId === "chapter-01";
+      const isCh2 = chapterId === "chapter-02";
       const isCh3 = chapterId === "chapter-03";
       const isCh4 = chapterId === "chapter-04";
       const isCh5 = chapterId === "chapter-05";
@@ -583,10 +584,12 @@ export function LivingBiologicalCanvas({
       const segW = 135 - junctionGap;
       for (const sx of cellPositions) {
         const yOff = Math.sin((sx / 640) * Math.PI) * -4 + vesselPulse * 0.4;
-        ctx.fillStyle = "rgba(46, 196, 182, 0.14)";
+        ctx.fillStyle = isCh2 ? "rgba(46, 196, 182, 0.2)" : "rgba(46, 196, 182, 0.14)";
         ctx.strokeStyle =
-          selectedActor === "vegfr2" ? "#F4F1EA" : "rgba(46, 196, 182, 0.85)";
-        ctx.lineWidth = 1.5;
+          selectedActor === "vegfr2" || isCh2
+            ? "#2EC4B6"
+            : "rgba(46, 196, 182, 0.85)";
+        ctx.lineWidth = isCh2 ? 1.85 : 1.5;
         ctx.beginPath();
         ctx.roundRect(sx, vesselY + yOff, segW, 23, 6);
         ctx.fill();
@@ -667,19 +670,62 @@ export function LivingBiologicalCanvas({
       }
 
       // VEGFR-1 Decoy Modulator
-      ctx.strokeStyle = selectedActor === "vegfr1" ? "#F4F1EA" : "#94A3B8";
-      ctx.lineWidth = 2;
+      ctx.strokeStyle = selectedActor === "vegfr1" ? "#F4F1EA" : isCh2 ? "#CBD5E1" : "#94A3B8";
+      ctx.lineWidth = isCh2 ? 2.4 : 2;
       ctx.setLineDash([4, 3]);
       ctx.beginPath();
       ctx.moveTo(552, vesselY);
       ctx.lineTo(552, vesselY - 24);
       ctx.stroke();
       ctx.setLineDash([]);
-      ctx.fillStyle = "rgba(148,163,184,0.45)";
+      ctx.fillStyle = isCh2 ? "rgba(148,163,184,0.65)" : "rgba(148,163,184,0.45)";
       ctx.fillRect(545, vesselY - 33, 14, 9);
-      ctx.fillStyle = "#A7B4C4";
+      ctx.fillStyle = isCh2 ? "#F4F1EA" : "#A7B4C4";
       ctx.font = "9px monospace";
       ctx.fillText("VEGFR-1", 552, vesselY + 15);
+
+      // Chapter-specific optical inset callouts to differentiate Ch. 01 (VEGF-A Dimer Geometry) vs. Ch. 02 (Endothelial Receivers)
+      if (isCh1) {
+        ctx.save();
+        ctx.fillStyle = "rgba(8,11,16,0.82)";
+        ctx.strokeStyle = "rgba(229,159,60,0.45)";
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.roundRect(22, 134, 188, 92, 8);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#E59F3C";
+        ctx.font = "9px monospace";
+        ctx.textAlign = "left";
+        ctx.fillText("HOMODIMER GEOMETRY", 34, 152);
+
+        drawVegfaDimer(ctx, 114, 184, Math.sin(t * 0.4) * 0.08, 1.55, false, 0, true);
+        ctx.fillStyle = "#F4F1EA";
+        ctx.font = "8.5px monospace";
+        ctx.textAlign = "center";
+        ctx.fillText("POLE A", 74, 214);
+        ctx.fillText("POLE B", 154, 214);
+        ctx.restore();
+      } else if (isCh2) {
+        ctx.save();
+        ctx.fillStyle = "rgba(8,11,16,0.82)";
+        ctx.strokeStyle = "rgba(46,196,182,0.5)";
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.roundRect(22, 146, 205, 76, 8);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#2EC4B6";
+        ctx.font = "9px monospace";
+        ctx.textAlign = "left";
+        ctx.fillText("QUIESCENT ENDOTHELIAL LINING", 34, 165);
+        ctx.fillStyle = "#A7B4C4";
+        ctx.fillText("· VEGFR-2: Primary switch (unlit)", 34, 185);
+        ctx.fillText("· VEGFR-1: High-affinity decoy", 34, 203);
+        ctx.restore();
+      }
 
       // 6. Free Circulating Bevacizumab Scouts (when therapeutic intercept is active)
       if (effectiveBevPct > 0) {
@@ -822,7 +868,7 @@ export function LivingBiologicalCanvas({
               : "vegfa"
           )
         }
-        className="relative block h-[300px] w-full cursor-pointer sm:h-[360px] lg:h-[410px]"
+        className="relative block h-[225px] w-full cursor-pointer sm:h-[340px] lg:h-[390px]"
       />
     </div>
   );

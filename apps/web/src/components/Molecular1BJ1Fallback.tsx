@@ -44,8 +44,8 @@ export function Molecular1BJ1Fallback({
       const z1 = x * sinY + z * cosY;
       const y1 = y * cosP - z1 * sinP;
       return {
-        px: 280 + x1 * 4.2,
-        py: 175 - y1 * 4.2,
+        px: 280 + x1 * 2.55,
+        py: 175 - y1 * 2.55,
       };
     };
 
@@ -176,7 +176,7 @@ export function Molecular1BJ1Fallback({
                       key={idx}
                       cx={p.px}
                       cy={p.py}
-                      r={isVegf ? 5.2 : 4.6}
+                      r={isVegf ? 4.2 : 3.6}
                       fill={strokeColor}
                       fillOpacity={opacity * 0.32}
                     />

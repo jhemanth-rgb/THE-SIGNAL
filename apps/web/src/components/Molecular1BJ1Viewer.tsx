@@ -12,7 +12,7 @@ import {
   PdbChainData,
 } from "@/lib/pdb1bj1";
 
-const ANGSTROM_TO_WORLD = 0.068;
+const ANGSTROM_TO_WORLD = 0.032;
 
 interface Molecular1BJ1SceneProps {
   dataset: Pdb1BJ1Dataset;
@@ -49,7 +49,7 @@ function ChainRibbon({
         )
     );
     const curve = new THREE.CatmullRomCurve3(pts, false, "catmullrom", 0.5);
-    const radius = chain.actorId === "vegfa" ? 0.088 : 0.062;
+    const radius = chain.actorId === "vegfa" ? 0.056 : 0.038;
     return new THREE.TubeGeometry(curve, Math.min(320, pts.length * 2), radius, 8, false);
   }, [chain]);
 
@@ -108,7 +108,7 @@ function ChainMolecularSurface({
         res.y * ANGSTROM_TO_WORLD,
         res.z * ANGSTROM_TO_WORLD
       );
-      const r = res.isInterface ? 0.195 : 0.165;
+      const r = res.isInterface ? 0.115 : 0.092;
       dummy.scale.setScalar(r);
       dummy.updateMatrix();
       mesh.setMatrixAt(idx, dummy.matrix);
@@ -180,7 +180,7 @@ function InterfaceHighlights({
 
   useEffect(() => {
     const dummy = new THREE.Object3D();
-    const scale = effectiveActor === "interface" ? 0.145 : 0.105 + pulseBoost * 0.025;
+    const scale = effectiveActor === "interface" ? 0.095 : 0.068 + pulseBoost * 0.016;
     if (vegfRef.current) {
       vegfPts.forEach((res, i) => {
         dummy.position.set(
@@ -350,14 +350,14 @@ function Molecular1BJ1Scene({
         {showStericZone && (
           <group>
             <mesh position={pole1}>
-              <icosahedronGeometry args={[0.92, 1]} />
+              <icosahedronGeometry args={[0.48, 1]} />
               <meshBasicMaterial color="#2EC4B6" wireframe transparent opacity={0.48} />
             </mesh>
             <mesh position={pole2}>
-              <icosahedronGeometry args={[0.92, 1]} />
+              <icosahedronGeometry args={[0.48, 1]} />
               <meshBasicMaterial color="#2EC4B6" wireframe transparent opacity={0.48} />
             </mesh>
-            <Html position={[pole1[0], pole1[1] + 1.05, pole1[2]]} center>
+            <Html position={[pole1[0], pole1[1] + 0.62, pole1[2]]} center>
               <div className="font-mono-specimen pointer-events-none whitespace-nowrap rounded border border-[#2EC4B6]/50 bg-[#080B10]/90 px-2 py-0.5 text-[9px] text-[#2EC4B6]">
                 SCHEMATIC VEGFR-2 OVERLAP (POLE 1)
               </div>
@@ -368,11 +368,11 @@ function Molecular1BJ1Scene({
         {/* Schematic Full-Length IgG1 Context */}
         {showSchematicIgG && (
           <group>
-            <mesh position={[0, 2.7, -1.2]}>
-              <cylinderGeometry args={[0.35, 0.45, 1.8, 12, 1, true]} />
+            <mesh position={[0, 1.55, -0.65]}>
+              <cylinderGeometry args={[0.2, 0.26, 0.95, 12, 1, true]} />
               <meshBasicMaterial color="#CBD5E1" wireframe transparent opacity={0.35} />
             </mesh>
-            <Html position={[0, 3.85, -1.2]} center>
+            <Html position={[0, 2.25, -0.65]} center>
               <div className="font-mono-specimen pointer-events-none whitespace-nowrap rounded border border-[var(--bg-hairline-dark-strong)] bg-[#080B10]/90 px-2 py-0.5 text-[9px] text-[#CBD5E1]">
                 SCHEMATIC IgG1 Fc STEM (NOT IN PDB 1BJ1)
               </div>
@@ -381,7 +381,7 @@ function Molecular1BJ1Scene({
         )}
 
         {selectedActor === "interface" && (
-          <Html position={[pole1[0], pole1[1] - 0.9, pole1[2]]} center>
+          <Html position={[pole1[0], pole1[1] - 0.56, pole1[2]]} center>
             <div className="font-mono-specimen pointer-events-none whitespace-nowrap rounded border border-[#4CC9F0]/60 bg-[#080B10]/95 px-2.5 py-1 text-[10px] text-[#F4F1EA]">
               4.5 Å INTERFACE · VEGF 80s LOOP ↔ FAB CDRs
             </div>
@@ -393,8 +393,8 @@ function Molecular1BJ1Scene({
         ref={controlsRef}
         enableDamping
         dampingFactor={0.08}
-        minDistance={3.2}
-        maxDistance={12}
+        minDistance={4.4}
+        maxDistance={18}
         onStart={onUserOrbitStart}
       />
     </>
@@ -421,6 +421,7 @@ export default function Molecular1BJ1Viewer(props: Molecular1BJ1ViewerProps) {
   const [inView, setInView] = useState<boolean>(true);
   const [tabHidden, setTabHidden] = useState<boolean>(false);
   const [userOrbitOverride, setUserOrbitOverride] = useState<boolean>(false);
+  const [canvasReady, setCanvasReady] = useState<boolean>(false);
   const [autoPhaseLabel, setAutoPhaseLabel] = useState<string>(
     "Sequence 1/3 · VEGF-A Homodimer (Chains V, W)"
   );
@@ -470,12 +471,28 @@ export default function Molecular1BJ1Viewer(props: Molecular1BJ1ViewerProps) {
         }
       }}
       data-animating={activeLoop ? "true" : "false"}
-      className="relative h-[320px] w-full overflow-hidden rounded-lg border border-[var(--bg-hairline-dark)] bg-[#090D13] sm:h-[380px] lg:h-[420px]"
+      className="relative h-[285px] w-full overflow-hidden rounded-lg border border-[var(--bg-hairline-dark)] bg-[#090D13] sm:h-[310px] lg:h-[280px] xl:h-[295px] 2xl:h-[330px]"
     >
+      {!canvasReady && (
+        <div
+          aria-live="polite"
+          className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-2 bg-[radial-gradient(circle_at_50%_48%,rgba(76,201,240,0.12),rgba(9,13,19,0.96)_68%)] p-4 text-center"
+        >
+          <div className="h-24 w-40 animate-pulse rounded-full border border-[var(--bio-mab-cdr)]/35 bg-[rgba(229,159,60,0.08)]" />
+          <p className="font-mono-specimen text-[11px] uppercase tracking-[0.1em] text-[var(--bio-mab-cdr)]">
+            Initializing PDB 1BJ1 3D WebGL View…
+          </p>
+          <p className="text-xs text-[var(--text-mist)]">
+            Loading 1,050 experimental Cα coordinates (2.40 Å X-ray crystal)
+          </p>
+        </div>
+      )}
+
       <Canvas
         dpr={dpr}
-        camera={{ position: [0, 0.8, 7.6], fov: 42 }}
+        camera={{ position: [0, 0.7, 10.6], fov: 42 }}
         frameloop={activeLoop ? "always" : "demand"}
+        onCreated={() => setCanvasReady(true)}
         onPointerMissed={() => props.onSelectActor("all")}
       >
         <Molecular1BJ1Scene
@@ -490,8 +507,8 @@ export default function Molecular1BJ1Viewer(props: Molecular1BJ1ViewerProps) {
 
       {/* Top Autonomous Sequence Status Pill */}
       {autoPhaseLabel && props.selectedActor === "all" && (
-        <div className="pointer-events-none absolute left-3 top-2.5">
-          <span className="font-mono-specimen rounded border border-[var(--bg-hairline-dark)] bg-[#080B10]/85 px-2.5 py-1 text-[10px] text-[var(--bio-mab-cdr)]">
+        <div className="pointer-events-none absolute left-2.5 right-2.5 top-2.5 sm:right-auto">
+          <span className="font-mono-specimen inline-block max-w-full truncate rounded border border-[var(--bg-hairline-dark)] bg-[#080B10]/85 px-2.5 py-1 text-[10px] text-[var(--bio-mab-cdr)]">
             {autoPhaseLabel}
           </span>
         </div>

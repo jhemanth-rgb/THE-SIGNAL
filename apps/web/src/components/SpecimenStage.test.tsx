@@ -122,4 +122,168 @@ describe("Stage 3.1 Autonomous Experience & PDB 1BJ1 Fallback", () => {
     expect(low.freeVegfaPct).toBeGreaterThan(high.freeVegfaPct);
     expect(high.vegfr2Pct).toBeGreaterThan(0);
   });
+
+  it("displays explicit Fab-12 vs Full IgG1 and sequence composition context in Chapter 04", () => {
+    mockMatchMedia(true);
+    const bundle = loadLocalSnapshotBundle();
+    const ch4 = bundle.chapters.find((c) => c.chapter_id === "chapter-04")!;
+    render(<SpecimenStage activeChapter={ch4} mechanismSteps={bundle.mechanismSteps} />);
+
+    expect(
+      screen.getByText(/amino-acid sequence composition across the full IgG1/i)
+    ).toBeInTheDocument();
+  });
+
+  it("renders PrologueTissueEnvironment controls and contextual oxygen gradient states", () => {
+    mockMatchMedia(false);
+    const bundle = loadLocalSnapshotBundle();
+    const prologue = bundle.chapters.find((c) => c.chapter_id === "prologue")!;
+    render(
+      <PrologueSection
+        chapter={prologue}
+        readingDepth="plain"
+        citationById={bundle.citationById}
+        onBegin={vi.fn()}
+        onSelectCitation={vi.fn()}
+      />
+    );
+
+    expect(
+      screen.getByLabelText(/Tissue-level cross-section illustrating spatial oxygen diffusion gradient/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/~1–2 mm illustrative threshold, not a universal biological constant/i)
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /> ~1–2 mm \(Hypoxic Core\)/i }));
+    expect(
+      screen.getByRole("button", { name: /> ~1–2 mm \(Hypoxic Core\)/i })
+    ).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("renders VegfaMolecularPortrait in Chapter 01 using experimental PDB 1BJ1 V/W chains with plain/deep disclosure", () => {
+    mockMatchMedia(false);
+    const bundle = loadLocalSnapshotBundle();
+    const ch1 = bundle.chapters.find((c) => c.chapter_id === "chapter-01")!;
+    const { rerender } = render(
+      <SpecimenStage
+        activeChapter={ch1}
+        mechanismSteps={bundle.mechanismSteps}
+        readingDepth="plain"
+      />
+    );
+
+    expect(
+      screen.getByLabelText(/Molecular specimen portrait of experimental PDB 1BJ1 VEGF-A homodimer chains V and W/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/VEGF-A Matched-Pair Signal \(from PDB 1BJ1 Complex\)/i)
+    ).toBeInTheDocument();
+    expect(screen.queryByText(/2\.40 Å Experimental Core/i)).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: "Pole A" }));
+    expect(
+      screen.getByText(/Pole A · Left Receptor-Docking End/i)
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: "Pole B" }));
+    expect(
+      screen.getByText(/Pole B · Opposite Receptor-Docking End/i)
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /VEGF121 \(Freely Diffusible\)/i }));
+    expect(
+      screen.getByText(/VEGF165 and VEGF121 are two versions of the same signal/i)
+    ).toBeInTheDocument();
+
+    rerender(
+      <SpecimenStage
+        activeChapter={ch1}
+        mechanismSteps={bundle.mechanismSteps}
+        readingDepth="deep"
+      />
+    );
+    expect(
+      screen.getByText(/Pole B · Opposite Receptor-Binding Surface/i)
+    ).toBeInTheDocument();
+  });
+
+  it("renders EndothelialMembraneScene in Chapter 02 with VEGFR-2 (KDR) and VEGFR-1 (Flt-1) inspection & arrow keys", () => {
+    mockMatchMedia(false);
+    const bundle = loadLocalSnapshotBundle();
+    const ch2 = bundle.chapters.find((c) => c.chapter_id === "chapter-02")!;
+    render(
+      <SpecimenStage
+        activeChapter={ch2}
+        mechanismSteps={bundle.mechanismSteps}
+        readingDepth="deep"
+      />
+    );
+
+    expect(
+      screen.getByLabelText(/phospholipid bilayer separating extracellular fluid from intracellular cytoplasm/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Scale Switch → Endothelial Surface Cutaway/i)
+    ).toBeInTheDocument();
+
+    const kdrBtn = screen.getByRole("button", { name: "VEGFR-2 (KDR)" });
+    fireEvent.click(kdrBtn);
+    expect(kdrBtn).toHaveAttribute("aria-pressed", "true");
+    expect(
+      screen.getByText(/VEGFR-2 \(KDR \/ Flk-1\) — Principal Angiogenic Signalling Mediator/i)
+    ).toBeInTheDocument();
+
+    // Verify ArrowRight cycles focus state to VEGFR-1 (Flt-1)
+    const group = screen.getByRole("group", { name: /Select endothelial membrane receptor/i });
+    fireEvent.keyDown(group, { key: "ArrowRight" });
+    expect(screen.getByRole("button", { name: "VEGFR-1 (Flt-1)" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    expect(
+      screen.getByText(/VEGFR-1 \(Flt-1\) — High-Affinity Regulatory Modulator & Decoy/i)
+    ).toBeInTheDocument();
+  });
+
+  it("renders IntracellularCascadeScene in Chapter 03 with Plain English hierarchy and Deep Science branch toggle", () => {
+    mockMatchMedia(false);
+    const bundle = loadLocalSnapshotBundle();
+    const ch3 = bundle.chapters.find((c) => c.chapter_id === "chapter-03")!;
+    const { rerender } = render(
+      <SpecimenStage
+        activeChapter={ch3}
+        mechanismSteps={bundle.mechanismSteps}
+        readingDepth="plain"
+      />
+    );
+
+    expect(
+      screen.getByLabelText(/Intracellular VEGFR-2 biochemical signalling cascade splitting phosphorylation/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Scale Switch → Inside the Blood Vessel Cell/i)
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Cell Growth \(Multiply\)/i }));
+    expect(screen.getByText(/Cell Growth Pathway/i)).toBeInTheDocument();
+    expect(screen.getByText(/encourages cells to divide and multiply/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Cell Survival \(Stay Alive\)/i }));
+    expect(screen.getByText(/Cell Survival Pathway/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Vessel Response \(Leak\)/i }));
+    expect(screen.getByText(/Vessel Response & Leak Pathway/i)).toBeInTheDocument();
+
+    // Switch to Deep Science reading depth to confirm Tyr951 / TSAd / VE-cadherin deep annotation appears
+    rerender(
+      <SpecimenStage
+        activeChapter={ch3}
+        mechanismSteps={bundle.mechanismSteps}
+        readingDepth="deep"
+      />
+    );
+    expect(screen.getByText(/Scale Switch → Intracellular Cytoplasm/i)).toBeInTheDocument();
+    expect(screen.getByText(/Phospho-Tyr951 recruits TSAd to activate Src/i)).toBeInTheDocument();
+  });
 });
